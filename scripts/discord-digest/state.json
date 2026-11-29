@@ -2383,9 +2383,6 @@
   "int-hrsgroupvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-heretechnologies": {
-   "first": "2026-11-24T04:18:11Z"
-  },
   "int-hetlaatstenieuws": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2599,8 +2596,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-866": {
-   "first": "2026-11-28T16:10:28Z"
+  "int-vdp-865": {
+   "first": "2026-11-29T00:37:46Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2802,7 +2799,6 @@
   }
  },
  "gone": {
-  "int-vdp-865": "2026-11-09T17:28:13Z",
   "int-wpenginebugbounty": "2026-11-10T02:08:09Z",
   "h1-dynatrace": "2026-11-10T15:35:55Z",
   "int-voiscooters": "2026-11-10T15:35:55Z",
@@ -2848,7 +2844,9 @@
   "int-website": "2026-11-28T16:10:28Z",
   "int-uzleuven": "2026-11-28T16:10:28Z",
   "int-upholdcom": "2026-11-28T16:10:28Z",
-  "int-vdp-868": "2026-11-28T16:10:28Z"
+  "int-vdp-868": "2026-11-28T16:10:28Z",
+  "int-heretechnologies": "2026-11-29T00:37:46Z",
+  "int-vdp-866": "2026-11-29T00:37:46Z"
  },
  "spotlight_history": [
   {
@@ -2897,6 +2895,6 @@
   }
  ],
  "last_weekly": "2026-11-24T04:18:11Z",
- "last_post": "2026-11-28T16:10:28Z",
- "last_run": "2026-11-28T16:10:28Z"
+ "last_post": "2026-11-29T00:37:46Z",
+ "last_run": "2026-11-29T00:37:46Z"
 }
