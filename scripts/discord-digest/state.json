@@ -2260,9 +2260,6 @@
   "int-attentiavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-nmt": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "int-axelspringersevulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2418,6 +2415,9 @@
   },
   "int-kuleuvenrdp": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-website": {
+   "first": "2026-11-29T16:15:32Z"
   },
   "int-kiwavdp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2841,12 +2841,12 @@
   "int-allegrobugbounty": "2026-11-28T01:58:45Z",
   "int-nvidiapublicbugbounty": "2026-11-28T01:58:45Z",
   "int-vdp-869": "2026-11-28T01:58:45Z",
-  "int-website": "2026-11-28T16:10:28Z",
   "int-uzleuven": "2026-11-28T16:10:28Z",
   "int-upholdcom": "2026-11-28T16:10:28Z",
   "int-vdp-868": "2026-11-28T16:10:28Z",
   "int-heretechnologies": "2026-11-29T00:37:46Z",
-  "int-vdp-866": "2026-11-29T00:37:46Z"
+  "int-vdp-866": "2026-11-29T00:37:46Z",
+  "int-nmt": "2026-11-29T16:15:32Z"
  },
  "spotlight_history": [
   {
@@ -2896,5 +2896,5 @@
  ],
  "last_weekly": "2026-11-24T04:18:11Z",
  "last_post": "2026-11-29T00:37:46Z",
- "last_run": "2026-11-29T00:37:46Z"
+ "last_run": "2026-11-29T16:15:32Z"
 }
