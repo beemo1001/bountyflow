@@ -82,6 +82,7 @@
   "int-sqillscorporatewebsite": "2026-09-30",
   "int-upholdcom": "2026-11-09",
   "int-uzleuven": "2026-09-30",
+  "int-vdp-864": "2026-11-30",
   "int-vdp-865": "2026-11-08",
   "int-vdp-866": "2026-11-08",
   "int-vdp-867": "2026-11-07",
@@ -1004,6 +1005,7 @@
   "int-usz-vdp",
   "int-uzleuven",
   "int-vdp",
+  "int-vdp-864",
   "int-vdp-865",
   "int-vdp-866",
   "int-vdp-867",
@@ -1086,5 +1088,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-11-29T16:15:32Z"
+ "updated": "2026-11-30T01:20:17Z"
 }
