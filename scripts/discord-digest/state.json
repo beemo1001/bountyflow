@@ -466,6 +466,9 @@
   "h1-intuit-rdp": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "h1-fifth-third-bank-vdp": {
+   "first": "2026-11-30T20:14:05Z"
+  },
   "h1-indrive": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1135,9 +1138,6 @@
   "h1-dyson": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-weblate": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "h1-disclosure-assistance": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1167,6 +1167,9 @@
   },
   "h1-quora": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "h1-brave": {
+   "first": "2026-11-30T20:14:05Z"
   },
   "h1-portswigger": {
    "first": "2026-11-08T20:29:03Z"
@@ -2260,6 +2263,9 @@
   "int-attentiavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-nmt": {
+   "first": "2026-11-30T20:14:05Z"
+  },
   "int-axelspringersevulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2416,6 +2422,9 @@
   "int-kuleuvenrdp": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-website": {
+   "first": "2026-11-30T20:14:05Z"
+  },
   "int-kiwavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2464,6 +2473,9 @@
   "int-nexuzhealthwebpacs": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-ninjakiwigames": {
+   "first": "2026-11-30T20:14:05Z"
+  },
   "int-nxtportvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2478,6 +2490,9 @@
   },
   "int-pdqcomprivate": {
    "first": "2026-11-17T16:52:57Z"
+  },
+  "int-partenaprofessionalvdp": {
+   "first": "2026-11-30T20:14:05Z"
   },
   "int-peoplecert": {
    "first": "2026-11-08T20:29:03Z"
@@ -2536,6 +2551,9 @@
   "int-simscale": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-skodaautoprivatebugbountyprogram": {
+   "first": "2026-11-30T20:14:05Z"
+  },
   "int-socialdeal": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2584,6 +2602,9 @@
   "int-tweakers": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-uzleuven": {
+   "first": "2026-11-30T20:14:05Z"
+  },
   "int-ubisoftvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2593,16 +2614,13 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-864": {
-   "first": "2026-11-30T01:20:17Z"
+  "int-vdp-871": {
+   "first": "2026-11-30T20:14:05Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
   },
   "int-vtmgo": {
-   "first": "2026-11-08T20:29:03Z"
-  },
-  "int-arkanenetwork": {
    "first": "2026-11-08T20:29:03Z"
   },
   "int-VismaResponsibleDisclosure": {
@@ -2815,7 +2833,6 @@
   "bc-fis-553": "2026-11-19T16:33:34Z",
   "h1-worldpay": "2026-11-20T16:08:46Z",
   "h1-global-payments": "2026-11-20T16:08:46Z",
-  "int-skodaautoprivatebugbountyprogram": "2026-11-20T16:08:46Z",
   "int-water-link": "2026-11-21T00:47:39Z",
   "bc-okapya": "2026-11-21T15:21:52Z",
   "h1-klarna": "2026-11-23T19:14:25Z",
@@ -2827,25 +2844,21 @@
   "int-altera": "2026-11-25T17:57:54Z",
   "int-lansweeper1": "2026-11-25T17:57:54Z",
   "int-vdp-873": "2026-11-25T17:57:54Z",
-  "h1-fifth-third-bank-vdp": "2026-11-26T02:12:11Z",
-  "h1-brave": "2026-11-26T02:12:11Z",
   "int-vdp-874": "2026-11-26T02:12:11Z",
   "h1-mondelez": "2026-11-26T17:42:43Z",
-  "int-ninjakiwigames": "2026-11-26T17:42:43Z",
-  "int-vdp-871": "2026-11-26T17:42:43Z",
   "ywh-fdj-united-online-betting-gaming-bug-bounty-program": "2026-11-26T17:42:43Z",
   "ywh-alasco-gmbh-bug-bounty-program": "2026-11-27T17:27:30Z",
   "int-allegrobugbounty": "2026-11-28T01:58:45Z",
   "int-nvidiapublicbugbounty": "2026-11-28T01:58:45Z",
   "int-vdp-869": "2026-11-28T01:58:45Z",
-  "int-uzleuven": "2026-11-28T16:10:28Z",
   "int-upholdcom": "2026-11-28T16:10:28Z",
   "int-vdp-868": "2026-11-28T16:10:28Z",
   "int-heretechnologies": "2026-11-29T00:37:46Z",
   "int-vdp-866": "2026-11-29T00:37:46Z",
-  "int-nmt": "2026-11-29T16:15:32Z",
-  "int-website": "2026-11-30T01:20:17Z",
-  "int-vdp-865": "2026-11-30T01:20:17Z"
+  "int-vdp-865": "2026-11-30T01:20:17Z",
+  "h1-weblate": "2026-11-30T20:14:05Z",
+  "int-vdp-864": "2026-11-30T20:14:05Z",
+  "int-arkanenetwork": "2026-11-30T20:14:05Z"
  },
  "spotlight_history": [
   {
@@ -2894,6 +2907,6 @@
   }
  ],
  "last_weekly": "2026-11-24T04:18:11Z",
- "last_post": "2026-11-30T01:20:17Z",
- "last_run": "2026-11-30T01:20:17Z"
+ "last_post": "2026-11-30T20:14:05Z",
+ "last_run": "2026-11-30T20:14:05Z"
 }

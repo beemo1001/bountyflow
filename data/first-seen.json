@@ -76,6 +76,7 @@
   "int-ninjakiwigames": "2026-11-18",
   "int-nvidiapublicbugbounty": "2026-10-12",
   "int-nxtportvdp": "2026-10-01",
+  "int-partenaprofessionalvdp": "2026-11-30",
   "int-pdqcomprivate": "2026-10-14",
   "int-rivianvdp": "2026-11-05",
   "int-skodaautoprivatebugbountyprogram": "2026-10-16",
@@ -961,6 +962,7 @@
   "int-onlineinschrijvingenbetalingstoepassing",
   "int-orbiavdp",
   "int-ouravulnerabilitydisclosureprogram",
+  "int-partenaprofessionalvdp",
   "int-pdqcomprivate",
   "int-peoplecert",
   "int-personio",
@@ -1088,5 +1090,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-11-30T01:20:17Z"
+ "updated": "2026-11-30T20:14:05Z"
 }
