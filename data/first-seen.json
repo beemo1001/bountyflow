@@ -32,11 +32,13 @@
   "h1-aegean-airlines-vdp": "2026-10-09",
   "h1-algolia": "2026-11-18",
   "h1-anker": "2026-11-13",
+  "h1-anthropic-model-safety": "2026-12-02",
   "h1-basecamp": "2026-10-20",
   "h1-bitmex": "2026-11-11",
   "h1-brave": "2026-09-28",
   "h1-coindcx-vdp": "2026-09-24",
   "h1-concretecms": "2026-10-29",
+  "h1-corporatetools": "2026-12-02",
   "h1-coupang": "2026-11-18",
   "h1-divvy-homes": "2026-11-12",
   "h1-expressionengine": "2026-11-18",
@@ -71,6 +73,7 @@
   "int-dstnybugbounty": "2026-10-15",
   "int-fluvius": "2026-10-19",
   "int-flywirevulnerabilitydiscloseprogram": "2026-11-09",
+  "int-hex": "2026-12-02",
   "int-lightsparkpublicbugbounty": "2026-11-04",
   "int-matecovdp": "2026-10-01",
   "int-ninjakiwigames": "2026-11-18",
@@ -101,6 +104,7 @@
   "int-wpenginebugbounty": "2026-09-28",
   "ywh-boursobank-bug-bounty-program": "2026-11-16",
   "ywh-govtech-vulnerability-disclosure-programme-policy": "2026-10-19",
+  "ywh-komoju-public-bug-bounty-program": "2026-12-02",
   "ywh-onedoc-sa-bug-bounty-program": "2026-10-14",
   "ywh-vfs-global-bug-bounty-program": "2026-10-15"
  },
@@ -434,6 +438,7 @@
   "h1-anker",
   "h1-anthropic",
   "h1-anthropic-cyber-jailbreak",
+  "h1-anthropic-model-safety",
   "h1-anywhererealestate",
   "h1-aon",
   "h1-apnic",
@@ -502,6 +507,7 @@
   "h1-compass-bbp",
   "h1-concretecms",
   "h1-corebridge-financial",
+  "h1-corporatetools",
   "h1-costco",
   "h1-coupang",
   "h1-coupang-tw",
@@ -926,6 +932,7 @@
   "int-heretechnologies",
   "int-hetlaatstenieuws",
   "int-hetparool",
+  "int-hex",
   "int-houseofhrvulnerabilitydisclosureprogram",
   "int-hrsgroupvdp",
   "int-huisvesting",
@@ -1059,6 +1066,7 @@
   "ywh-imou-public-bug-bounty-program",
   "ywh-infomaniak-bug-bounty-program",
   "ywh-kiteworks-public-bug-bounty-program-1",
+  "ywh-komoju-public-bug-bounty-program",
   "ywh-louis-vuitton-malletier-public-bug-bounty-program",
   "ywh-maya-public-bug-bounty-program",
   "ywh-mediamarktsaturn-bug-bounty-program",
@@ -1090,5 +1098,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-11-30T20:14:05Z"
+ "updated": "2026-12-02T04:27:39Z"
 }
