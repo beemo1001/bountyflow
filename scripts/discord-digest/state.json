@@ -2269,6 +2269,9 @@
   "int-attentiavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-nmt": {
+   "first": "2026-12-03T09:02:01Z"
+  },
   "int-axelspringersevulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2286,9 +2289,6 @@
   },
   "int-borgwarnervdp": {
    "first": "2026-11-10T02:08:09Z"
-  },
-  "int-dummy": {
-   "first": "2026-11-08T20:29:03Z"
   },
   "int-buhlergroupvdp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2428,9 +2428,6 @@
   "int-kuleuvenrdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-website": {
-   "first": "2026-11-30T20:14:05Z"
-  },
   "int-kiwavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2508,9 +2505,6 @@
   },
   "int-vdp": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-postibugbounty": {
-   "first": "2026-11-25T17:57:54Z"
   },
   "int-proofvdp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2614,8 +2608,11 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-871": {
-   "first": "2026-11-30T20:14:05Z"
+  "int-upholdcom": {
+   "first": "2026-12-03T09:02:01Z"
+  },
+  "int-vdp-870": {
+   "first": "2026-12-03T09:02:01Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2718,9 +2715,6 @@
   },
   "ywh-infomaniak-bug-bounty-program": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "ywh-komoju-public-bug-bounty-program": {
-   "first": "2026-12-02T04:27:39Z"
   },
   "ywh-kiteworks-public-bug-bounty-program-1": {
    "first": "2026-11-08T20:29:03Z"
@@ -2836,7 +2830,6 @@
   "bc-okapya": "2026-11-21T15:21:52Z",
   "h1-klarna": "2026-11-23T19:14:25Z",
   "bc-elementor-bug-bounty-program-539": "2026-11-23T19:14:25Z",
-  "int-vdp-870": "2026-11-23T19:14:25Z",
   "h1-oasisprotocol": "2026-11-24T18:53:10Z",
   "int-challenge1126": "2026-11-24T18:53:10Z",
   "h1-publitas": "2026-11-25T17:57:54Z",
@@ -2849,7 +2842,6 @@
   "ywh-alasco-gmbh-bug-bounty-program": "2026-11-27T17:27:30Z",
   "int-allegrobugbounty": "2026-11-28T01:58:45Z",
   "int-vdp-869": "2026-11-28T01:58:45Z",
-  "int-upholdcom": "2026-11-28T16:10:28Z",
   "int-vdp-868": "2026-11-28T16:10:28Z",
   "int-heretechnologies": "2026-11-29T00:37:46Z",
   "int-vdp-866": "2026-11-29T00:37:46Z",
@@ -2858,21 +2850,17 @@
   "int-vdp-864": "2026-11-30T20:14:05Z",
   "int-arkanenetwork": "2026-11-30T20:14:05Z",
   "h1-anthropic-cyber-jailbreak": "2026-12-02T04:27:39Z",
-  "int-nmt": "2026-12-02T04:27:39Z",
   "int-ninjakiwigames": "2026-12-02T04:27:39Z",
   "int-partenaprofessionalvdp": "2026-12-02T04:27:39Z",
   "int-uzleuven": "2026-12-02T04:27:39Z",
-  "int-yahoobugbounty": "2026-12-02T04:27:39Z"
+  "int-yahoobugbounty": "2026-12-02T04:27:39Z",
+  "int-dummy": "2026-12-03T09:02:01Z",
+  "int-website": "2026-12-03T09:02:01Z",
+  "int-postibugbounty": "2026-12-03T09:02:01Z",
+  "int-vdp-871": "2026-12-03T09:02:01Z",
+  "ywh-komoju-public-bug-bounty-program": "2026-12-03T09:02:01Z"
  },
  "spotlight_history": [
-  {
-   "id": "bc-bytera-marketplace-managed-bug-bounty-engagement",
-   "at": "2026-11-08T20:29:03Z"
-  },
-  {
-   "id": "h1-freshworks",
-   "at": "2026-11-08T20:29:03Z"
-  },
   {
    "id": "int-rivianvdp",
    "at": "2026-11-08T20:29:03Z"
@@ -2908,9 +2896,21 @@
   {
    "id": "h1-visa",
    "at": "2026-11-24T04:18:11Z"
+  },
+  {
+   "id": "h1-corporatetools",
+   "at": "2026-12-03T09:02:01Z"
+  },
+  {
+   "id": "h1-twilio",
+   "at": "2026-12-03T09:02:01Z"
+  },
+  {
+   "id": "h1-marriott",
+   "at": "2026-12-03T09:02:01Z"
   }
  ],
- "last_weekly": "2026-11-24T04:18:11Z",
- "last_post": "2026-12-02T04:27:39Z",
- "last_run": "2026-12-02T04:27:39Z"
+ "last_weekly": "2026-12-03T09:02:01Z",
+ "last_post": "2026-12-03T09:02:01Z",
+ "last_run": "2026-12-03T09:02:01Z"
 }
