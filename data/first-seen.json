@@ -74,6 +74,7 @@
   "int-fluvius": "2026-10-19",
   "int-flywirevulnerabilitydiscloseprogram": "2026-11-09",
   "int-hex": "2026-12-02",
+  "int-kilocodevulnerabilitydisclosureprogram": "2026-12-04",
   "int-lightsparkpublicbugbounty": "2026-11-04",
   "int-matecovdp": "2026-10-01",
   "int-ninjakiwigames": "2026-11-18",
@@ -945,6 +946,7 @@
   "int-intergamma",
   "int-intigriti",
   "int-ivovulnerabilitydisclosureprogram",
+  "int-kilocodevulnerabilitydisclosureprogram",
   "int-kiwavdp",
   "int-kruidvat",
   "int-kuleuvenrdp",
@@ -1098,5 +1100,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-12-03T09:02:01Z"
+ "updated": "2026-12-04T09:55:41Z"
 }
