@@ -58,6 +58,7 @@
   "h1-publitas": "2026-10-21",
   "h1-smartsheet-vdp": "2026-10-29",
   "h1-solidus": "2026-11-02",
+  "h1-spacexsi": "2026-12-05",
   "h1-stellar": "2026-09-24",
   "h1-verisk-vdp": "2026-10-09",
   "h1-walt-io": "2026-09-29",
@@ -786,6 +787,7 @@
   "h1-solidus",
   "h1-sony",
   "h1-sorare",
+  "h1-spacexsi",
   "h1-spotify",
   "h1-stagingdoteverydotorg",
   "h1-starbucks",
@@ -1100,5 +1102,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-12-04T09:55:41Z"
+ "updated": "2026-12-05T01:46:59Z"
 }
