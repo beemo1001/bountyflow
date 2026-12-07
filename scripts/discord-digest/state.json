@@ -2479,9 +2479,6 @@
   "int-orbiavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-pdqcomprivate": {
-   "first": "2026-11-17T16:52:57Z"
-  },
   "int-peoplecert": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2596,8 +2593,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-865": {
-   "first": "2026-12-06T16:22:15Z"
+  "int-vdp-864": {
+   "first": "2026-12-07T01:12:24Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2827,7 +2824,6 @@
   "int-vdp-868": "2026-11-28T16:10:28Z",
   "int-heretechnologies": "2026-11-29T00:37:46Z",
   "h1-weblate": "2026-11-30T20:14:05Z",
-  "int-vdp-864": "2026-11-30T20:14:05Z",
   "int-arkanenetwork": "2026-11-30T20:14:05Z",
   "h1-anthropic-cyber-jailbreak": "2026-12-02T04:27:39Z",
   "int-ninjakiwigames": "2026-12-02T04:27:39Z",
@@ -2850,7 +2846,9 @@
   "int-upholdcom": "2026-12-05T01:46:59Z",
   "int-vdp-869": "2026-12-05T01:46:59Z",
   "int-monzopublicbugbountyprogram": "2026-12-06T16:22:15Z",
-  "int-vdp-866": "2026-12-06T16:22:15Z"
+  "int-vdp-866": "2026-12-06T16:22:15Z",
+  "int-pdqcomprivate": "2026-12-07T01:12:24Z",
+  "int-vdp-865": "2026-12-07T01:12:24Z"
  },
  "spotlight_history": [
   {
@@ -2904,5 +2902,5 @@
  ],
  "last_weekly": "2026-12-03T09:02:01Z",
  "last_post": "2026-12-05T01:46:59Z",
- "last_run": "2026-12-06T16:22:15Z"
+ "last_run": "2026-12-07T01:12:24Z"
 }
