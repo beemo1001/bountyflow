@@ -886,9 +886,6 @@
   "h1-stripo": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-lemlist": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "h1-exodus": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1138,6 +1135,9 @@
   "h1-dyson": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "h1-weblate": {
+   "first": "2026-12-07T20:45:56Z"
+  },
   "h1-disclosure-assistance": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1167,6 +1167,9 @@
   },
   "h1-quora": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "h1-brave": {
+   "first": "2026-12-07T20:45:56Z"
   },
   "h1-portswigger": {
    "first": "2026-11-08T20:29:03Z"
@@ -1253,9 +1256,6 @@
    "first": "2026-11-08T20:29:03Z"
   },
   "h1-kayak": {
-   "first": "2026-11-08T20:29:03Z"
-  },
-  "h1-basecamp": {
    "first": "2026-11-08T20:29:03Z"
   },
   "h1-shopify": {
@@ -1682,9 +1682,6 @@
    "first": "2026-11-08T20:29:03Z"
   },
   "bc-hostgator-latam-bug-bounty": {
-   "first": "2026-11-08T20:29:03Z"
-  },
-  "bc-hpe-networking-product-public-program": {
    "first": "2026-11-08T20:29:03Z"
   },
   "bc-the-hut-group-public-managed-bug-bounty-engagement": {
@@ -2449,6 +2446,9 @@
   "int-mobilevikings": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-nvidiapublicbugbounty": {
+   "first": "2026-12-07T20:45:56Z"
+  },
   "int-nvidiavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2467,6 +2467,9 @@
   "int-nexuzhealthwebpacs": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-ninjakiwigames": {
+   "first": "2026-12-07T20:45:56Z"
+  },
   "int-nxtportvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2478,6 +2481,9 @@
   },
   "int-orbiavdp": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-pdqcomprivate": {
+   "first": "2026-12-07T20:45:56Z"
   },
   "int-peoplecert": {
    "first": "2026-11-08T20:29:03Z"
@@ -2566,6 +2572,9 @@
   "int-theperfumeshop": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-thetelegraphvdp": {
+   "first": "2026-12-07T20:45:56Z"
+  },
   "int-toastvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2593,8 +2602,11 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-864": {
-   "first": "2026-12-07T01:12:24Z"
+  "int-upholdcom": {
+   "first": "2026-12-07T20:45:56Z"
+  },
+  "int-vdp-868": {
+   "first": "2026-12-07T20:45:56Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2821,12 +2833,9 @@
   "ywh-fdj-united-online-betting-gaming-bug-bounty-program": "2026-11-26T17:42:43Z",
   "ywh-alasco-gmbh-bug-bounty-program": "2026-11-27T17:27:30Z",
   "int-allegrobugbounty": "2026-11-28T01:58:45Z",
-  "int-vdp-868": "2026-11-28T16:10:28Z",
   "int-heretechnologies": "2026-11-29T00:37:46Z",
-  "h1-weblate": "2026-11-30T20:14:05Z",
   "int-arkanenetwork": "2026-11-30T20:14:05Z",
   "h1-anthropic-cyber-jailbreak": "2026-12-02T04:27:39Z",
-  "int-ninjakiwigames": "2026-12-02T04:27:39Z",
   "int-partenaprofessionalvdp": "2026-12-02T04:27:39Z",
   "int-uzleuven": "2026-12-02T04:27:39Z",
   "int-yahoobugbounty": "2026-12-02T04:27:39Z",
@@ -2837,18 +2846,18 @@
   "h1-stellar": "2026-12-04T09:55:41Z",
   "h1-algolia": "2026-12-04T09:55:41Z",
   "int-anacondavdp": "2026-12-04T09:55:41Z",
-  "int-nvidiapublicbugbounty": "2026-12-04T09:55:41Z",
   "int-vdp-870": "2026-12-04T09:55:41Z",
   "h1-northerntechhq": "2026-12-05T01:46:59Z",
-  "h1-brave": "2026-12-05T01:46:59Z",
   "h1-x": "2026-12-05T01:46:59Z",
   "int-postibugbounty": "2026-12-05T01:46:59Z",
-  "int-upholdcom": "2026-12-05T01:46:59Z",
   "int-vdp-869": "2026-12-05T01:46:59Z",
   "int-monzopublicbugbountyprogram": "2026-12-06T16:22:15Z",
   "int-vdp-866": "2026-12-06T16:22:15Z",
-  "int-pdqcomprivate": "2026-12-07T01:12:24Z",
-  "int-vdp-865": "2026-12-07T01:12:24Z"
+  "int-vdp-865": "2026-12-07T01:12:24Z",
+  "h1-lemlist": "2026-12-07T20:45:56Z",
+  "h1-basecamp": "2026-12-07T20:45:56Z",
+  "bc-hpe-networking-product-public-program": "2026-12-07T20:45:56Z",
+  "int-vdp-864": "2026-12-07T20:45:56Z"
  },
  "spotlight_history": [
   {
@@ -2901,6 +2910,6 @@
   }
  ],
  "last_weekly": "2026-12-03T09:02:01Z",
- "last_post": "2026-12-05T01:46:59Z",
- "last_run": "2026-12-07T01:12:24Z"
+ "last_post": "2026-12-07T20:45:56Z",
+ "last_run": "2026-12-07T20:45:56Z"
 }
