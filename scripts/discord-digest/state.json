@@ -208,9 +208,6 @@
   "h1-whoop-bug-bounty": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-hex": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "h1-hubspot": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -886,6 +883,9 @@
   "h1-stripo": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "h1-lemlist": {
+   "first": "2026-12-08T19:31:13Z"
+  },
   "h1-exodus": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1126,6 +1126,9 @@
   "h1-bumble": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "h1-omise": {
+   "first": "2026-12-08T19:31:13Z"
+  },
   "h1-spotify": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1257,6 +1260,9 @@
   },
   "h1-kayak": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "h1-basecamp": {
+   "first": "2026-12-08T19:31:13Z"
   },
   "h1-shopify": {
    "first": "2026-11-08T20:29:03Z"
@@ -2236,6 +2242,9 @@
   "int-algemeendagblad": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-allegrobugbounty": {
+   "first": "2026-12-08T19:31:13Z"
+  },
   "int-altera": {
    "first": "2026-12-05T01:46:59Z"
   },
@@ -2359,9 +2368,6 @@
   "int-excoscalebugbounty": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-fing": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "int-fluvius": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2443,12 +2449,6 @@
   "int-matecovdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-mobilevikings": {
-   "first": "2026-11-08T20:29:03Z"
-  },
-  "int-nvidiapublicbugbounty": {
-   "first": "2026-12-07T20:45:56Z"
-  },
   "int-nvidiavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2466,9 +2466,6 @@
   },
   "int-nexuzhealthwebpacs": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-ninjakiwigames": {
-   "first": "2026-12-07T20:45:56Z"
   },
   "int-nxtportvdp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2587,6 +2584,9 @@
   "int-trouw": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-truelayer": {
+   "first": "2026-12-08T19:31:13Z"
+  },
   "int-truelayervdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2602,11 +2602,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-upholdcom": {
-   "first": "2026-12-07T20:45:56Z"
-  },
-  "int-vdp-868": {
-   "first": "2026-12-07T20:45:56Z"
+  "int-vdp-867": {
+   "first": "2026-12-08T19:31:13Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2776,9 +2773,6 @@
   "ywh-tencent-bug-bounty-program": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "ywh-thuringer-aufbaubank-bug-bounty-program": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "ywh-vfs-global-bug-bounty-program": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2832,7 +2826,6 @@
   "h1-mondelez": "2026-11-26T17:42:43Z",
   "ywh-fdj-united-online-betting-gaming-bug-bounty-program": "2026-11-26T17:42:43Z",
   "ywh-alasco-gmbh-bug-bounty-program": "2026-11-27T17:27:30Z",
-  "int-allegrobugbounty": "2026-11-28T01:58:45Z",
   "int-heretechnologies": "2026-11-29T00:37:46Z",
   "int-arkanenetwork": "2026-11-30T20:14:05Z",
   "h1-anthropic-cyber-jailbreak": "2026-12-02T04:27:39Z",
@@ -2854,10 +2847,16 @@
   "int-monzopublicbugbountyprogram": "2026-12-06T16:22:15Z",
   "int-vdp-866": "2026-12-06T16:22:15Z",
   "int-vdp-865": "2026-12-07T01:12:24Z",
-  "h1-lemlist": "2026-12-07T20:45:56Z",
-  "h1-basecamp": "2026-12-07T20:45:56Z",
   "bc-hpe-networking-product-public-program": "2026-12-07T20:45:56Z",
-  "int-vdp-864": "2026-12-07T20:45:56Z"
+  "int-vdp-864": "2026-12-07T20:45:56Z",
+  "h1-hex": "2026-12-08T19:31:13Z",
+  "int-fing": "2026-12-08T19:31:13Z",
+  "int-mobilevikings": "2026-12-08T19:31:13Z",
+  "int-nvidiapublicbugbounty": "2026-12-08T19:31:13Z",
+  "int-ninjakiwigames": "2026-12-08T19:31:13Z",
+  "int-upholdcom": "2026-12-08T19:31:13Z",
+  "int-vdp-868": "2026-12-08T19:31:13Z",
+  "ywh-thuringer-aufbaubank-bug-bounty-program": "2026-12-08T19:31:13Z"
  },
  "spotlight_history": [
   {
@@ -2910,6 +2909,6 @@
   }
  ],
  "last_weekly": "2026-12-03T09:02:01Z",
- "last_post": "2026-12-07T20:45:56Z",
- "last_run": "2026-12-07T20:45:56Z"
+ "last_post": "2026-12-08T19:31:13Z",
+ "last_run": "2026-12-08T19:31:13Z"
 }
