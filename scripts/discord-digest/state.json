@@ -1036,9 +1036,6 @@
   "h1-paypal": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-mariadb": {
-   "first": "2026-11-28T16:10:28Z"
-  },
   "h1-chaturbate": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2242,9 +2239,6 @@
   "int-algemeendagblad": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-allegrobugbounty": {
-   "first": "2026-12-08T19:31:13Z"
-  },
   "int-altera": {
    "first": "2026-12-05T01:46:59Z"
   },
@@ -2368,6 +2362,9 @@
   "int-excoscalebugbounty": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-fing": {
+   "first": "2026-12-09T22:26:09Z"
+  },
   "int-fluvius": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2425,6 +2422,9 @@
   "int-kilocodevulnerabilitydisclosureprogram": {
    "first": "2026-12-04T09:55:41Z"
   },
+  "int-website": {
+   "first": "2026-12-09T22:26:09Z"
+  },
   "int-kiwavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2448,6 +2448,12 @@
   },
   "int-matecovdp": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-mobilevikings": {
+   "first": "2026-12-09T22:26:09Z"
+  },
+  "int-nvidiapublicbugbounty": {
+   "first": "2026-12-09T22:26:09Z"
   },
   "int-nvidiavdp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2602,8 +2608,11 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-867": {
-   "first": "2026-12-08T19:31:13Z"
+  "int-upholdcom": {
+   "first": "2026-12-09T22:26:09Z"
+  },
+  "int-vdp-870": {
+   "first": "2026-12-09T22:26:09Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2619,6 +2628,9 @@
   },
   "int-voivulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-wpenginebugbounty": {
+   "first": "2026-12-09T22:26:09Z"
   },
   "int-wpengine": {
    "first": "2026-11-08T20:29:03Z"
@@ -2639,9 +2651,6 @@
    "first": "2026-11-08T20:29:03Z"
   },
   "int-e-tracker": {
-   "first": "2026-11-08T20:29:03Z"
-  },
-  "int-ehealthhub&meta-hubvznkul": {
    "first": "2026-11-08T20:29:03Z"
   },
   "int-intigriti": {
@@ -2752,9 +2761,6 @@
   "ywh-sante-publique-france-bugbounty-public-program": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "ywh-sogexia": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "ywh-swapcard": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2796,7 +2802,6 @@
   }
  },
  "gone": {
-  "int-wpenginebugbounty": "2026-11-10T02:08:09Z",
   "h1-dynatrace": "2026-11-10T15:35:55Z",
   "int-voiscooters": "2026-11-10T15:35:55Z",
   "h1-litellm": "2026-11-11T00:02:23Z",
@@ -2832,14 +2837,12 @@
   "int-partenaprofessionalvdp": "2026-12-02T04:27:39Z",
   "int-uzleuven": "2026-12-02T04:27:39Z",
   "int-yahoobugbounty": "2026-12-02T04:27:39Z",
-  "int-website": "2026-12-03T09:02:01Z",
   "int-vdp-871": "2026-12-03T09:02:01Z",
   "ywh-komoju-public-bug-bounty-program": "2026-12-03T09:02:01Z",
   "h1-insightly": "2026-12-04T09:55:41Z",
   "h1-stellar": "2026-12-04T09:55:41Z",
   "h1-algolia": "2026-12-04T09:55:41Z",
   "int-anacondavdp": "2026-12-04T09:55:41Z",
-  "int-vdp-870": "2026-12-04T09:55:41Z",
   "h1-northerntechhq": "2026-12-05T01:46:59Z",
   "h1-x": "2026-12-05T01:46:59Z",
   "int-postibugbounty": "2026-12-05T01:46:59Z",
@@ -2850,13 +2853,14 @@
   "bc-hpe-networking-product-public-program": "2026-12-07T20:45:56Z",
   "int-vdp-864": "2026-12-07T20:45:56Z",
   "h1-hex": "2026-12-08T19:31:13Z",
-  "int-fing": "2026-12-08T19:31:13Z",
-  "int-mobilevikings": "2026-12-08T19:31:13Z",
-  "int-nvidiapublicbugbounty": "2026-12-08T19:31:13Z",
   "int-ninjakiwigames": "2026-12-08T19:31:13Z",
-  "int-upholdcom": "2026-12-08T19:31:13Z",
   "int-vdp-868": "2026-12-08T19:31:13Z",
-  "ywh-thuringer-aufbaubank-bug-bounty-program": "2026-12-08T19:31:13Z"
+  "ywh-thuringer-aufbaubank-bug-bounty-program": "2026-12-08T19:31:13Z",
+  "h1-mariadb": "2026-12-09T22:26:09Z",
+  "int-allegrobugbounty": "2026-12-09T22:26:09Z",
+  "int-vdp-867": "2026-12-09T22:26:09Z",
+  "int-ehealthhub&meta-hubvznkul": "2026-12-09T22:26:09Z",
+  "ywh-sogexia": "2026-12-09T22:26:09Z"
  },
  "spotlight_history": [
   {
@@ -2909,6 +2913,6 @@
   }
  ],
  "last_weekly": "2026-12-03T09:02:01Z",
- "last_post": "2026-12-08T19:31:13Z",
- "last_run": "2026-12-08T19:31:13Z"
+ "last_post": "2026-12-09T22:26:09Z",
+ "last_run": "2026-12-09T22:26:09Z"
 }
