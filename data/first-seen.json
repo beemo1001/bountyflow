@@ -85,6 +85,7 @@
   "int-partenaprofessionalvdp": "2026-11-30",
   "int-pdqcomprivate": "2026-10-14",
   "int-rivianvdp": "2026-11-05",
+  "int-saltohomesolutions": "2026-12-11",
   "int-skodaautoprivatebugbountyprogram": "2026-10-16",
   "int-sqillscorporatewebsite": "2026-09-30",
   "int-thetelegraphvdp": "2026-12-07",
@@ -995,6 +996,7 @@
   "int-ripencc",
   "int-rivianbugbounty",
   "int-rivianvdp",
+  "int-saltohomesolutions",
   "int-saltovulnerabilitydisclosure",
   "int-sbbglobal",
   "int-signicatresponsibledisclosure",
@@ -1108,5 +1110,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-12-09T22:26:09Z"
+ "updated": "2026-12-11T00:09:51Z"
 }

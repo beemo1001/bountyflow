@@ -262,9 +262,6 @@
   "h1-hpe-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-itau-unibanco": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "h1-supabase": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1131,6 +1128,9 @@
   },
   "h1-roblox": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "h1-stellar": {
+   "first": "2026-12-11T00:09:51Z"
   },
   "h1-dyson": {
    "first": "2026-11-08T20:29:03Z"
@@ -2239,6 +2239,9 @@
   "int-algemeendagblad": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-allegrobugbounty": {
+   "first": "2026-12-11T00:09:51Z"
+  },
   "int-altera": {
    "first": "2026-12-05T01:46:59Z"
   },
@@ -2362,9 +2365,6 @@
   "int-excoscalebugbounty": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-fing": {
-   "first": "2026-12-09T22:26:09Z"
-  },
   "int-fluvius": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2430,6 +2430,9 @@
   },
   "int-kruidvat": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-lansweeper1": {
+   "first": "2026-12-11T00:09:51Z"
   },
   "int-libelle": {
    "first": "2026-11-08T20:29:03Z"
@@ -2500,6 +2503,9 @@
   "int-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-postibugbounty": {
+   "first": "2026-12-11T00:09:51Z"
+  },
   "int-proofvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2533,6 +2539,9 @@
   "int-sbbglobal": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-saltohomesolutions": {
+   "first": "2026-12-11T00:09:51Z"
+  },
   "int-saltovulnerabilitydisclosure": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2541,9 +2550,6 @@
   },
   "int-simscale": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-skodaautoprivatebugbountyprogram": {
-   "first": "2026-11-30T20:14:05Z"
   },
   "int-socialdeal": {
    "first": "2026-11-08T20:29:03Z"
@@ -2599,6 +2605,9 @@
   "int-tweakers": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-uzleuven": {
+   "first": "2026-12-11T00:09:51Z"
+  },
   "int-ubisoftvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2611,8 +2620,8 @@
   "int-upholdcom": {
    "first": "2026-12-09T22:26:09Z"
   },
-  "int-vdp-870": {
-   "first": "2026-12-09T22:26:09Z"
+  "int-vdp-873": {
+   "first": "2026-12-11T00:09:51Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2652,6 +2661,9 @@
   },
   "int-e-tracker": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-ehealthhub&meta-hubvznkul": {
+   "first": "2026-12-11T00:09:51Z"
   },
   "int-intigriti": {
    "first": "2026-11-08T20:29:03Z"
@@ -2802,9 +2814,6 @@
   }
  },
  "gone": {
-  "h1-dynatrace": "2026-11-10T15:35:55Z",
-  "int-voiscooters": "2026-11-10T15:35:55Z",
-  "h1-litellm": "2026-11-11T00:02:23Z",
   "h1-filezilla": "2026-11-12T01:32:06Z",
   "int-vdp-876": "2026-11-12T01:32:06Z",
   "h1-estee-lauder": "2026-11-13T00:22:18Z",
@@ -2825,8 +2834,6 @@
   "h1-oasisprotocol": "2026-11-24T18:53:10Z",
   "int-challenge1126": "2026-11-24T18:53:10Z",
   "h1-publitas": "2026-11-25T17:57:54Z",
-  "int-lansweeper1": "2026-11-25T17:57:54Z",
-  "int-vdp-873": "2026-11-25T17:57:54Z",
   "int-vdp-874": "2026-11-26T02:12:11Z",
   "h1-mondelez": "2026-11-26T17:42:43Z",
   "ywh-fdj-united-online-betting-gaming-bug-bounty-program": "2026-11-26T17:42:43Z",
@@ -2835,17 +2842,14 @@
   "int-arkanenetwork": "2026-11-30T20:14:05Z",
   "h1-anthropic-cyber-jailbreak": "2026-12-02T04:27:39Z",
   "int-partenaprofessionalvdp": "2026-12-02T04:27:39Z",
-  "int-uzleuven": "2026-12-02T04:27:39Z",
   "int-yahoobugbounty": "2026-12-02T04:27:39Z",
   "int-vdp-871": "2026-12-03T09:02:01Z",
   "ywh-komoju-public-bug-bounty-program": "2026-12-03T09:02:01Z",
   "h1-insightly": "2026-12-04T09:55:41Z",
-  "h1-stellar": "2026-12-04T09:55:41Z",
   "h1-algolia": "2026-12-04T09:55:41Z",
   "int-anacondavdp": "2026-12-04T09:55:41Z",
   "h1-northerntechhq": "2026-12-05T01:46:59Z",
   "h1-x": "2026-12-05T01:46:59Z",
-  "int-postibugbounty": "2026-12-05T01:46:59Z",
   "int-vdp-869": "2026-12-05T01:46:59Z",
   "int-monzopublicbugbountyprogram": "2026-12-06T16:22:15Z",
   "int-vdp-866": "2026-12-06T16:22:15Z",
@@ -2857,10 +2861,12 @@
   "int-vdp-868": "2026-12-08T19:31:13Z",
   "ywh-thuringer-aufbaubank-bug-bounty-program": "2026-12-08T19:31:13Z",
   "h1-mariadb": "2026-12-09T22:26:09Z",
-  "int-allegrobugbounty": "2026-12-09T22:26:09Z",
   "int-vdp-867": "2026-12-09T22:26:09Z",
-  "int-ehealthhub&meta-hubvznkul": "2026-12-09T22:26:09Z",
-  "ywh-sogexia": "2026-12-09T22:26:09Z"
+  "ywh-sogexia": "2026-12-09T22:26:09Z",
+  "h1-itau-unibanco": "2026-12-11T00:09:51Z",
+  "int-fing": "2026-12-11T00:09:51Z",
+  "int-skodaautoprivatebugbountyprogram": "2026-12-11T00:09:51Z",
+  "int-vdp-870": "2026-12-11T00:09:51Z"
  },
  "spotlight_history": [
   {
@@ -2913,6 +2919,6 @@
   }
  ],
  "last_weekly": "2026-12-03T09:02:01Z",
- "last_post": "2026-12-09T22:26:09Z",
- "last_run": "2026-12-09T22:26:09Z"
+ "last_post": "2026-12-11T00:09:51Z",
+ "last_run": "2026-12-11T00:09:51Z"
 }
