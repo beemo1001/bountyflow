@@ -2266,9 +2266,6 @@
   "int-axelspringersevulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-bmc": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "int-bmwgroup": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2365,6 +2362,9 @@
   "int-excoscalebugbounty": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-fing": {
+   "first": "2026-12-12T00:29:28Z"
+  },
   "int-fluvius": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2379,6 +2379,9 @@
   },
   "int-hrsgroupvdp": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-heretechnologies": {
+   "first": "2026-12-12T00:29:28Z"
   },
   "int-hetlaatstenieuws": {
    "first": "2026-11-08T20:29:03Z"
@@ -2422,17 +2425,11 @@
   "int-kilocodevulnerabilitydisclosureprogram": {
    "first": "2026-12-04T09:55:41Z"
   },
-  "int-website": {
-   "first": "2026-12-09T22:26:09Z"
-  },
   "int-kiwavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
   "int-kruidvat": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-lansweeper1": {
-   "first": "2026-12-11T00:09:51Z"
   },
   "int-libelle": {
    "first": "2026-11-08T20:29:03Z"
@@ -2476,6 +2473,9 @@
   "int-nexuzhealthwebpacs": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-ninjakiwigames": {
+   "first": "2026-12-12T00:29:28Z"
+  },
   "int-nxtportvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2487,9 +2487,6 @@
   },
   "int-orbiavdp": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-pdqcomprivate": {
-   "first": "2026-12-07T20:45:56Z"
   },
   "int-peoplecert": {
    "first": "2026-11-08T20:29:03Z"
@@ -2521,9 +2518,6 @@
   "int-ripencc": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-randstad": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "int-redbull": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2538,9 +2532,6 @@
   },
   "int-sbbglobal": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-saltohomesolutions": {
-   "first": "2026-12-11T00:09:51Z"
   },
   "int-saltovulnerabilitydisclosure": {
    "first": "2026-11-08T20:29:03Z"
@@ -2562,6 +2553,9 @@
   },
   "int-speakapresponsibledisclosure": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-sqillscorporatewebsite": {
+   "first": "2026-12-12T00:29:28Z"
   },
   "int-storebrand-rd": {
    "first": "2026-11-08T20:29:03Z"
@@ -2596,9 +2590,6 @@
   "int-trouw": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-truelayer": {
-   "first": "2026-12-08T19:31:13Z"
-  },
   "int-truelayervdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2620,8 +2611,8 @@
   "int-upholdcom": {
    "first": "2026-12-09T22:26:09Z"
   },
-  "int-vdp-873": {
-   "first": "2026-12-11T00:09:51Z"
+  "int-vdp-870": {
+   "first": "2026-12-12T00:29:28Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2637,9 +2628,6 @@
   },
   "int-voivulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-wpenginebugbounty": {
-   "first": "2026-12-09T22:26:09Z"
   },
   "int-wpengine": {
    "first": "2026-11-08T20:29:03Z"
@@ -2838,7 +2826,6 @@
   "h1-mondelez": "2026-11-26T17:42:43Z",
   "ywh-fdj-united-online-betting-gaming-bug-bounty-program": "2026-11-26T17:42:43Z",
   "ywh-alasco-gmbh-bug-bounty-program": "2026-11-27T17:27:30Z",
-  "int-heretechnologies": "2026-11-29T00:37:46Z",
   "int-arkanenetwork": "2026-11-30T20:14:05Z",
   "h1-anthropic-cyber-jailbreak": "2026-12-02T04:27:39Z",
   "int-partenaprofessionalvdp": "2026-12-02T04:27:39Z",
@@ -2857,16 +2844,22 @@
   "bc-hpe-networking-product-public-program": "2026-12-07T20:45:56Z",
   "int-vdp-864": "2026-12-07T20:45:56Z",
   "h1-hex": "2026-12-08T19:31:13Z",
-  "int-ninjakiwigames": "2026-12-08T19:31:13Z",
   "int-vdp-868": "2026-12-08T19:31:13Z",
   "ywh-thuringer-aufbaubank-bug-bounty-program": "2026-12-08T19:31:13Z",
   "h1-mariadb": "2026-12-09T22:26:09Z",
   "int-vdp-867": "2026-12-09T22:26:09Z",
   "ywh-sogexia": "2026-12-09T22:26:09Z",
   "h1-itau-unibanco": "2026-12-11T00:09:51Z",
-  "int-fing": "2026-12-11T00:09:51Z",
   "int-skodaautoprivatebugbountyprogram": "2026-12-11T00:09:51Z",
-  "int-vdp-870": "2026-12-11T00:09:51Z"
+  "int-bmc": "2026-12-12T00:29:28Z",
+  "int-website": "2026-12-12T00:29:28Z",
+  "int-lansweeper1": "2026-12-12T00:29:28Z",
+  "int-pdqcomprivate": "2026-12-12T00:29:28Z",
+  "int-randstad": "2026-12-12T00:29:28Z",
+  "int-saltohomesolutions": "2026-12-12T00:29:28Z",
+  "int-truelayer": "2026-12-12T00:29:28Z",
+  "int-vdp-873": "2026-12-12T00:29:28Z",
+  "int-wpenginebugbounty": "2026-12-12T00:29:28Z"
  },
  "spotlight_history": [
   {
@@ -2919,6 +2912,6 @@
   }
  ],
  "last_weekly": "2026-12-03T09:02:01Z",
- "last_post": "2026-12-11T00:09:51Z",
- "last_run": "2026-12-11T00:09:51Z"
+ "last_post": "2026-12-12T00:29:28Z",
+ "last_run": "2026-12-12T00:29:28Z"
 }
