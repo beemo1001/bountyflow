@@ -2236,6 +2236,9 @@
   "int-algemeendagblad": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-allegrobugbounty": {
+   "first": "2026-12-13T22:51:01Z"
+  },
   "int-altera": {
    "first": "2026-12-05T01:46:59Z"
   },
@@ -2356,9 +2359,6 @@
   "int-excoscalebugbounty": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-fing": {
-   "first": "2026-12-12T00:29:28Z"
-  },
   "int-fluvius": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2370,9 +2370,6 @@
   },
   "int-hrsgroupvdp": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-heretechnologies": {
-   "first": "2026-12-12T00:29:28Z"
   },
   "int-hetlaatstenieuws": {
    "first": "2026-11-08T20:29:03Z"
@@ -2590,11 +2587,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-upholdcom": {
-   "first": "2026-12-09T22:26:09Z"
-  },
-  "int-vdp-864": {
-   "first": "2026-12-12T23:05:48Z"
+  "int-vdp-862": {
+   "first": "2026-12-13T22:51:01Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2781,9 +2775,6 @@
   }
  },
  "gone": {
-  "h1-estee-lauder": "2026-11-13T00:22:18Z",
-  "h1-eufy-security": "2026-11-13T15:23:29Z",
-  "ywh-superbank-public-bug-bounty-program": "2026-11-13T15:23:29Z",
   "h1-sheer-bbp": "2026-11-16T16:59:37Z",
   "ywh-cryptobox-bug-bounty": "2026-11-16T16:59:37Z",
   "int-datacamp": "2026-11-17T02:28:32Z",
@@ -2837,13 +2828,16 @@
   "int-vdp-873": "2026-12-12T00:29:28Z",
   "int-wpenginebugbounty": "2026-12-12T00:29:28Z",
   "h1-brave": "2026-12-12T23:05:48Z",
-  "int-allegrobugbounty": "2026-12-12T23:05:48Z",
   "int-gulp": "2026-12-12T23:05:48Z",
   "int-ninjakiwigames": "2026-12-12T23:05:48Z",
   "int-personio": "2026-12-12T23:05:48Z",
   "int-tempo-team": "2026-12-12T23:05:48Z",
   "int-vdp-870": "2026-12-12T23:05:48Z",
-  "int-yacht": "2026-12-12T23:05:48Z"
+  "int-yacht": "2026-12-12T23:05:48Z",
+  "int-fing": "2026-12-13T22:51:01Z",
+  "int-heretechnologies": "2026-12-13T22:51:01Z",
+  "int-upholdcom": "2026-12-13T22:51:01Z",
+  "int-vdp-864": "2026-12-13T22:51:01Z"
  },
  "spotlight_history": [
   {
@@ -2896,6 +2890,6 @@
   }
  ],
  "last_weekly": "2026-12-12T23:05:48Z",
- "last_post": "2026-12-12T23:05:48Z",
- "last_run": "2026-12-12T23:05:48Z"
+ "last_post": "2026-12-13T22:51:01Z",
+ "last_run": "2026-12-13T22:51:01Z"
 }
