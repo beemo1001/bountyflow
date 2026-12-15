@@ -910,9 +910,6 @@
   "h1-coinspot": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-gocardless-bbp": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "h1-equifax": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -969,9 +966,6 @@
   },
   "h1-instacart": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "h1-phpbb": {
-   "first": "2026-11-21T00:47:39Z"
   },
   "h1-ford": {
    "first": "2026-11-08T20:29:03Z"
@@ -1150,9 +1144,6 @@
   "h1-discourse": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-enjin": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "h1-nintendo": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1167,6 +1158,9 @@
   },
   "h1-quora": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "h1-brave": {
+   "first": "2026-12-15T03:36:14Z"
   },
   "h1-portswigger": {
    "first": "2026-11-08T20:29:03Z"
@@ -1289,9 +1283,6 @@
    "first": "2026-11-08T20:29:03Z"
   },
   "h1-yelp": {
-   "first": "2026-11-08T20:29:03Z"
-  },
-  "h1-informatica": {
    "first": "2026-11-08T20:29:03Z"
   },
   "h1-vimeo": {
@@ -2293,9 +2284,6 @@
   "int-responsiblevulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-cloudways": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "int-cokeonenorthamerica": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2317,6 +2305,9 @@
   "int-dashlanevulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-datacamp": {
+   "first": "2026-12-15T03:36:14Z"
+  },
   "int-demorgen": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2324,9 +2315,6 @@
    "first": "2026-11-08T20:29:03Z"
   },
   "int-privatebankdelen": {
-   "first": "2026-11-08T20:29:03Z"
-  },
-  "int-digitalocean": {
    "first": "2026-11-08T20:29:03Z"
   },
   "int-donorboxvdp": {
@@ -2370,6 +2358,9 @@
   },
   "int-hrsgroupvdp": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-heretechnologies": {
+   "first": "2026-12-15T03:36:14Z"
   },
   "int-hetlaatstenieuws": {
    "first": "2026-11-08T20:29:03Z"
@@ -2473,8 +2464,14 @@
   "int-orbiavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-partenaprofessionalvdp": {
+   "first": "2026-12-15T03:36:14Z"
+  },
   "int-peoplecert": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-personio": {
+   "first": "2026-12-15T03:36:14Z"
   },
   "int-portofantwerp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2586,6 +2583,9 @@
   },
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-upholdcom": {
+   "first": "2026-12-15T03:36:14Z"
   },
   "int-vdp-862": {
    "first": "2026-12-13T22:51:01Z"
@@ -2777,7 +2777,6 @@
  "gone": {
   "h1-sheer-bbp": "2026-11-16T16:59:37Z",
   "ywh-cryptobox-bug-bounty": "2026-11-16T16:59:37Z",
-  "int-datacamp": "2026-11-17T02:28:32Z",
   "h1-1password": "2026-11-17T16:52:57Z",
   "int-veriffbugbounty": "2026-11-18T16:26:42Z",
   "int-vdp-872": "2026-11-19T01:12:59Z",
@@ -2796,7 +2795,6 @@
   "ywh-alasco-gmbh-bug-bounty-program": "2026-11-27T17:27:30Z",
   "int-arkanenetwork": "2026-11-30T20:14:05Z",
   "h1-anthropic-cyber-jailbreak": "2026-12-02T04:27:39Z",
-  "int-partenaprofessionalvdp": "2026-12-02T04:27:39Z",
   "int-yahoobugbounty": "2026-12-02T04:27:39Z",
   "int-vdp-871": "2026-12-03T09:02:01Z",
   "ywh-komoju-public-bug-bounty-program": "2026-12-03T09:02:01Z",
@@ -2827,17 +2825,19 @@
   "int-truelayer": "2026-12-12T00:29:28Z",
   "int-vdp-873": "2026-12-12T00:29:28Z",
   "int-wpenginebugbounty": "2026-12-12T00:29:28Z",
-  "h1-brave": "2026-12-12T23:05:48Z",
   "int-gulp": "2026-12-12T23:05:48Z",
   "int-ninjakiwigames": "2026-12-12T23:05:48Z",
-  "int-personio": "2026-12-12T23:05:48Z",
   "int-tempo-team": "2026-12-12T23:05:48Z",
   "int-vdp-870": "2026-12-12T23:05:48Z",
   "int-yacht": "2026-12-12T23:05:48Z",
   "int-fing": "2026-12-13T22:51:01Z",
-  "int-heretechnologies": "2026-12-13T22:51:01Z",
-  "int-upholdcom": "2026-12-13T22:51:01Z",
-  "int-vdp-864": "2026-12-13T22:51:01Z"
+  "int-vdp-864": "2026-12-13T22:51:01Z",
+  "h1-gocardless-bbp": "2026-12-15T03:36:14Z",
+  "h1-phpbb": "2026-12-15T03:36:14Z",
+  "h1-enjin": "2026-12-15T03:36:14Z",
+  "h1-informatica": "2026-12-15T03:36:14Z",
+  "int-cloudways": "2026-12-15T03:36:14Z",
+  "int-digitalocean": "2026-12-15T03:36:14Z"
  },
  "spotlight_history": [
   {
@@ -2890,6 +2890,6 @@
   }
  ],
  "last_weekly": "2026-12-12T23:05:48Z",
- "last_post": "2026-12-13T22:51:01Z",
- "last_run": "2026-12-13T22:51:01Z"
+ "last_post": "2026-12-15T03:36:14Z",
+ "last_run": "2026-12-15T03:36:14Z"
 }
