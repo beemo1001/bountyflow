@@ -916,9 +916,6 @@
   "h1-top-echelon-software": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-solidus": {
-   "first": "2026-11-24T18:53:10Z"
-  },
   "h1-worklytics": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2335,6 +2332,9 @@
   "int-excoscalebugbounty": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-fing": {
+   "first": "2026-12-16T17:57:13Z"
+  },
   "int-fluvius": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2358,6 +2358,9 @@
   },
   "int-hex": {
    "first": "2026-12-02T04:27:39Z"
+  },
+  "int-hostingersprintprogrampov": {
+   "first": "2026-12-16T17:57:13Z"
   },
   "int-houseofhrvulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
@@ -2455,6 +2458,9 @@
   "int-orbiavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-pdqcomprivate": {
+   "first": "2026-12-16T17:57:13Z"
+  },
   "int-partenaprofessionalvdp": {
    "first": "2026-12-15T03:36:14Z"
   },
@@ -2502,6 +2508,9 @@
   },
   "int-sbbglobal": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-saltohomesolutions": {
+   "first": "2026-12-16T17:57:13Z"
   },
   "int-saltovulnerabilitydisclosure": {
    "first": "2026-11-08T20:29:03Z"
@@ -2557,6 +2566,9 @@
   "int-trouw": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-truelayer": {
+   "first": "2026-12-16T17:57:13Z"
+  },
   "int-truelayervdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2575,8 +2587,11 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-858": {
-   "first": "2026-12-16T02:56:24Z"
+  "int-upholdcom": {
+   "first": "2026-12-16T17:57:13Z"
+  },
+  "int-vdp-863": {
+   "first": "2026-12-16T17:57:13Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2658,6 +2673,9 @@
   },
   "ywh-ezviz-bug-bounty-program": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "ywh-fdj-united-online-betting-gaming-bug-bounty-program": {
+   "first": "2026-12-16T17:57:13Z"
   },
   "ywh-grw-trading-fze-bug-bounty-program": {
    "first": "2026-11-08T20:29:03Z"
@@ -2763,8 +2781,6 @@
   }
  },
  "gone": {
-  "h1-sheer-bbp": "2026-11-16T16:59:37Z",
-  "ywh-cryptobox-bug-bounty": "2026-11-16T16:59:37Z",
   "h1-1password": "2026-11-17T16:52:57Z",
   "int-veriffbugbounty": "2026-11-18T16:26:42Z",
   "int-vdp-872": "2026-11-19T01:12:59Z",
@@ -2779,7 +2795,6 @@
   "h1-publitas": "2026-11-25T17:57:54Z",
   "int-vdp-874": "2026-11-26T02:12:11Z",
   "h1-mondelez": "2026-11-26T17:42:43Z",
-  "ywh-fdj-united-online-betting-gaming-bug-bounty-program": "2026-11-26T17:42:43Z",
   "ywh-alasco-gmbh-bug-bounty-program": "2026-11-27T17:27:30Z",
   "int-arkanenetwork": "2026-11-30T20:14:05Z",
   "h1-anthropic-cyber-jailbreak": "2026-12-02T04:27:39Z",
@@ -2806,10 +2821,7 @@
   "int-skodaautoprivatebugbountyprogram": "2026-12-11T00:09:51Z",
   "int-bmc": "2026-12-12T00:29:28Z",
   "int-lansweeper1": "2026-12-12T00:29:28Z",
-  "int-pdqcomprivate": "2026-12-12T00:29:28Z",
   "int-randstad": "2026-12-12T00:29:28Z",
-  "int-saltohomesolutions": "2026-12-12T00:29:28Z",
-  "int-truelayer": "2026-12-12T00:29:28Z",
   "int-vdp-873": "2026-12-12T00:29:28Z",
   "int-wpenginebugbounty": "2026-12-12T00:29:28Z",
   "int-gulp": "2026-12-12T23:05:48Z",
@@ -2817,7 +2829,6 @@
   "int-tempo-team": "2026-12-12T23:05:48Z",
   "int-vdp-870": "2026-12-12T23:05:48Z",
   "int-yacht": "2026-12-12T23:05:48Z",
-  "int-fing": "2026-12-13T22:51:01Z",
   "int-vdp-864": "2026-12-13T22:51:01Z",
   "h1-gocardless-bbp": "2026-12-15T03:36:14Z",
   "h1-phpbb": "2026-12-15T03:36:14Z",
@@ -2830,8 +2841,9 @@
   "h1-freshworks": "2026-12-16T02:56:24Z",
   "h1-matomo": "2026-12-16T02:56:24Z",
   "int-datacamp": "2026-12-16T02:56:24Z",
-  "int-upholdcom": "2026-12-16T02:56:24Z",
-  "int-vdp-862": "2026-12-16T02:56:24Z"
+  "int-vdp-862": "2026-12-16T02:56:24Z",
+  "h1-solidus": "2026-12-16T17:57:13Z",
+  "int-vdp-858": "2026-12-16T17:57:13Z"
  },
  "spotlight_history": [
   {
@@ -2884,6 +2896,6 @@
   }
  ],
  "last_weekly": "2026-12-12T23:05:48Z",
- "last_post": "2026-12-16T02:56:24Z",
- "last_run": "2026-12-16T02:56:24Z"
+ "last_post": "2026-12-16T17:57:13Z",
+ "last_run": "2026-12-16T17:57:13Z"
 }

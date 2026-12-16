@@ -77,6 +77,7 @@
   "int-fluvius": "2026-10-19",
   "int-flywirevulnerabilitydiscloseprogram": "2026-11-09",
   "int-hex": "2026-12-02",
+  "int-hostingersprintprogrampov": "2026-12-16",
   "int-kilocodevulnerabilitydisclosureprogram": "2026-12-04",
   "int-lightsparkpublicbugbounty": "2026-11-04",
   "int-matecovdp": "2026-10-01",
@@ -95,6 +96,7 @@
   "int-uzleuven": "2026-09-30",
   "int-vdp-858": "2026-12-16",
   "int-vdp-862": "2026-12-13",
+  "int-vdp-863": "2026-12-16",
   "int-vdp-864": "2026-11-30",
   "int-vdp-865": "2026-11-08",
   "int-vdp-866": "2026-11-08",
@@ -945,6 +947,7 @@
   "int-hetlaatstenieuws",
   "int-hetparool",
   "int-hex",
+  "int-hostingersprintprogrampov",
   "int-houseofhrvulnerabilitydisclosureprogram",
   "int-hrsgroupvdp",
   "int-huisvesting",
@@ -1032,6 +1035,7 @@
   "int-vdp",
   "int-vdp-858",
   "int-vdp-862",
+  "int-vdp-863",
   "int-vdp-864",
   "int-vdp-865",
   "int-vdp-866",
@@ -1116,5 +1120,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-12-16T02:56:24Z"
+ "updated": "2026-12-16T17:57:13Z"
 }
