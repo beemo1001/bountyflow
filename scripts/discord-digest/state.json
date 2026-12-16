@@ -67,9 +67,6 @@
   "h1-gogo-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-coupang-tw": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "h1-live-nation": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -460,9 +457,6 @@
   "h1-intuit-rdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-fifth-third-bank-vdp": {
-   "first": "2026-11-30T20:14:05Z"
-  },
   "h1-indrive": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -748,9 +742,6 @@
   "h1-paystack-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-freshworks": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "h1-judgeme": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -998,9 +989,6 @@
    "first": "2026-11-08T20:29:03Z"
   },
   "h1-flickr": {
-   "first": "2026-11-08T20:29:03Z"
-  },
-  "h1-matomo": {
    "first": "2026-11-08T20:29:03Z"
   },
   "h1-nisc": {
@@ -1482,6 +1470,9 @@
   },
   "bc-canva": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "bc-capable-for-confluence-managed-bug-bounty-engagement": {
+   "first": "2026-12-16T02:56:24Z"
   },
   "bc-cappsule-sarl-marketplace-bug-bounty-program": {
    "first": "2026-11-08T20:29:03Z"
@@ -2305,9 +2296,6 @@
   "int-dashlanevulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-datacamp": {
-   "first": "2026-12-15T03:36:14Z"
-  },
   "int-demorgen": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2403,6 +2391,9 @@
   },
   "int-kilocodevulnerabilitydisclosureprogram": {
    "first": "2026-12-04T09:55:41Z"
+  },
+  "int-website": {
+   "first": "2026-12-16T02:56:24Z"
   },
   "int-kiwavdp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2584,11 +2575,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-upholdcom": {
-   "first": "2026-12-15T03:36:14Z"
-  },
-  "int-vdp-862": {
-   "first": "2026-12-13T22:51:01Z"
+  "int-vdp-858": {
+   "first": "2026-12-16T02:56:24Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2817,7 +2805,6 @@
   "h1-itau-unibanco": "2026-12-11T00:09:51Z",
   "int-skodaautoprivatebugbountyprogram": "2026-12-11T00:09:51Z",
   "int-bmc": "2026-12-12T00:29:28Z",
-  "int-website": "2026-12-12T00:29:28Z",
   "int-lansweeper1": "2026-12-12T00:29:28Z",
   "int-pdqcomprivate": "2026-12-12T00:29:28Z",
   "int-randstad": "2026-12-12T00:29:28Z",
@@ -2837,7 +2824,14 @@
   "h1-enjin": "2026-12-15T03:36:14Z",
   "h1-informatica": "2026-12-15T03:36:14Z",
   "int-cloudways": "2026-12-15T03:36:14Z",
-  "int-digitalocean": "2026-12-15T03:36:14Z"
+  "int-digitalocean": "2026-12-15T03:36:14Z",
+  "h1-coupang-tw": "2026-12-16T02:56:24Z",
+  "h1-fifth-third-bank-vdp": "2026-12-16T02:56:24Z",
+  "h1-freshworks": "2026-12-16T02:56:24Z",
+  "h1-matomo": "2026-12-16T02:56:24Z",
+  "int-datacamp": "2026-12-16T02:56:24Z",
+  "int-upholdcom": "2026-12-16T02:56:24Z",
+  "int-vdp-862": "2026-12-16T02:56:24Z"
  },
  "spotlight_history": [
   {
@@ -2890,6 +2884,6 @@
   }
  ],
  "last_weekly": "2026-12-12T23:05:48Z",
- "last_post": "2026-12-15T03:36:14Z",
- "last_run": "2026-12-15T03:36:14Z"
+ "last_post": "2026-12-16T02:56:24Z",
+ "last_run": "2026-12-16T02:56:24Z"
 }

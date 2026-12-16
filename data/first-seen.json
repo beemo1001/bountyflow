@@ -9,6 +9,7 @@
   "bc-binance": "2026-09-22",
   "bc-bloompeak-s-bug-bounty": "2026-10-01",
   "bc-bytera-marketplace-managed-bug-bounty-engagement": "2026-11-04",
+  "bc-capable-for-confluence-managed-bug-bounty-engagement": "2026-12-16",
   "bc-cvent-bug-bounty-": "2026-10-09",
   "bc-decadis-ag": "2026-10-09",
   "bc-dell-technologies-application-bug-bounty": "2026-09-24",
@@ -92,6 +93,7 @@
   "int-truelayer": "2026-12-08",
   "int-upholdcom": "2026-11-09",
   "int-uzleuven": "2026-09-30",
+  "int-vdp-858": "2026-12-16",
   "int-vdp-862": "2026-12-13",
   "int-vdp-864": "2026-11-30",
   "int-vdp-865": "2026-11-08",
@@ -168,6 +170,7 @@
   "bc-bytera-marketplace-managed-bug-bounty-engagement",
   "bc-caelor-group",
   "bc-canva",
+  "bc-capable-for-confluence-managed-bug-bounty-engagement",
   "bc-cappsule-sarl-marketplace-bug-bounty-program",
   "bc-cash-app",
   "bc-catapult-labs-bug-bounty",
@@ -1027,6 +1030,7 @@
   "int-usz-vdp",
   "int-uzleuven",
   "int-vdp",
+  "int-vdp-858",
   "int-vdp-862",
   "int-vdp-864",
   "int-vdp-865",
@@ -1112,5 +1116,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-12-15T03:36:14Z"
+ "updated": "2026-12-16T02:56:24Z"
 }
