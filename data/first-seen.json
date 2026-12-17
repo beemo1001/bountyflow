@@ -95,6 +95,7 @@
   "int-truelayer": "2026-12-08",
   "int-upholdcom": "2026-11-09",
   "int-uzleuven": "2026-09-30",
+  "int-vdp-853": "2026-12-17",
   "int-vdp-857": "2026-12-17",
   "int-vdp-858": "2026-12-16",
   "int-vdp-862": "2026-12-13",
@@ -1036,6 +1037,7 @@
   "int-usz-vdp",
   "int-uzleuven",
   "int-vdp",
+  "int-vdp-853",
   "int-vdp-857",
   "int-vdp-858",
   "int-vdp-862",
@@ -1124,5 +1126,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-12-17T14:20:42Z"
+ "updated": "2026-12-17T22:48:05Z"
 }

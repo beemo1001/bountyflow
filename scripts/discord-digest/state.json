@@ -937,9 +937,6 @@
   "h1-capital-one": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-reddit": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "h1-msd": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2269,9 +2266,6 @@
   "int-crossborderfines": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-cybersecuritycoalition": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "int-dhlvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2383,9 +2377,6 @@
   "int-kilocodevulnerabilitydisclosureprogram": {
    "first": "2026-12-04T09:55:41Z"
   },
-  "int-website": {
-   "first": "2026-12-16T02:56:24Z"
-  },
   "int-kiwavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2433,9 +2424,6 @@
   },
   "int-nexuzhealthwebpacs": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-ninjakiwigames": {
-   "first": "2026-12-17T14:20:42Z"
   },
   "int-nxtportvdp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2572,8 +2560,8 @@
   "int-upholdcom": {
    "first": "2026-12-16T17:57:13Z"
   },
-  "int-vdp-857": {
-   "first": "2026-12-17T14:20:42Z"
+  "int-vdp-853": {
+   "first": "2026-12-17T22:48:05Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2763,7 +2751,6 @@
   }
  },
  "gone": {
-  "h1-1password": "2026-11-17T16:52:57Z",
   "int-veriffbugbounty": "2026-11-18T16:26:42Z",
   "int-vdp-872": "2026-11-19T01:12:59Z",
   "bc-fis-553": "2026-11-19T16:33:34Z",
@@ -2833,7 +2820,12 @@
   "bc-nemetschek": "2026-12-17T14:20:42Z",
   "int-altera": "2026-12-17T14:20:42Z",
   "int-saltohomesolutions": "2026-12-17T14:20:42Z",
-  "int-vdp-858": "2026-12-17T14:20:42Z"
+  "int-vdp-858": "2026-12-17T14:20:42Z",
+  "h1-reddit": "2026-12-17T22:48:05Z",
+  "int-cybersecuritycoalition": "2026-12-17T22:48:05Z",
+  "int-website": "2026-12-17T22:48:05Z",
+  "int-ninjakiwigames": "2026-12-17T22:48:05Z",
+  "int-vdp-857": "2026-12-17T22:48:05Z"
  },
  "spotlight_history": [
   {
@@ -2886,6 +2878,6 @@
   }
  ],
  "last_weekly": "2026-12-12T23:05:48Z",
- "last_post": "2026-12-17T14:20:42Z",
- "last_run": "2026-12-17T14:20:42Z"
+ "last_post": "2026-12-17T22:48:05Z",
+ "last_run": "2026-12-17T22:48:05Z"
 }
