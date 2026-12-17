@@ -1825,8 +1825,8 @@
   "bc-navarambh": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "bc-nemetschek": {
-   "first": "2026-11-08T20:29:03Z"
+  "bc-nemetschek-bulgaria": {
+   "first": "2026-12-17T14:20:42Z"
   },
   "bc-neogov-public-assets": {
    "first": "2026-11-08T20:29:03Z"
@@ -2212,9 +2212,6 @@
   "int-allegrobugbounty": {
    "first": "2026-12-13T22:51:01Z"
   },
-  "int-altera": {
-   "first": "2026-12-05T01:46:59Z"
-  },
   "int-arboniavdpprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2437,6 +2434,9 @@
   "int-nexuzhealthwebpacs": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-ninjakiwigames": {
+   "first": "2026-12-17T14:20:42Z"
+  },
   "int-nxtportvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2499,9 +2499,6 @@
   },
   "int-sbbglobal": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-saltohomesolutions": {
-   "first": "2026-12-16T17:57:13Z"
   },
   "int-saltovulnerabilitydisclosure": {
    "first": "2026-11-08T20:29:03Z"
@@ -2575,8 +2572,8 @@
   "int-upholdcom": {
    "first": "2026-12-16T17:57:13Z"
   },
-  "int-vdp-858": {
-   "first": "2026-12-17T00:56:24Z"
+  "int-vdp-857": {
+   "first": "2026-12-17T14:20:42Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2810,7 +2807,6 @@
   "int-vdp-873": "2026-12-12T00:29:28Z",
   "int-wpenginebugbounty": "2026-12-12T00:29:28Z",
   "int-gulp": "2026-12-12T23:05:48Z",
-  "int-ninjakiwigames": "2026-12-12T23:05:48Z",
   "int-tempo-team": "2026-12-12T23:05:48Z",
   "int-vdp-870": "2026-12-12T23:05:48Z",
   "int-yacht": "2026-12-12T23:05:48Z",
@@ -2833,7 +2829,11 @@
   "int-fing": "2026-12-17T00:56:24Z",
   "int-truelayer": "2026-12-17T00:56:24Z",
   "int-uzleuven": "2026-12-17T00:56:24Z",
-  "int-vdp-863": "2026-12-17T00:56:24Z"
+  "int-vdp-863": "2026-12-17T00:56:24Z",
+  "bc-nemetschek": "2026-12-17T14:20:42Z",
+  "int-altera": "2026-12-17T14:20:42Z",
+  "int-saltohomesolutions": "2026-12-17T14:20:42Z",
+  "int-vdp-858": "2026-12-17T14:20:42Z"
  },
  "spotlight_history": [
   {
@@ -2886,6 +2886,6 @@
   }
  ],
  "last_weekly": "2026-12-12T23:05:48Z",
- "last_post": "2026-12-16T17:57:13Z",
- "last_run": "2026-12-17T00:56:24Z"
+ "last_post": "2026-12-17T14:20:42Z",
+ "last_run": "2026-12-17T14:20:42Z"
 }
