@@ -1534,9 +1534,6 @@
   "bc-consensus-by-coindesk": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "bc-craft-coders-marketplace-bug-bounty": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "bc-creativas": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1869,6 +1866,9 @@
   },
   "bc-opensea-managed-bug-bounty-program": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "bc-opensea-managed-bug-bounty-program-622": {
+   "first": "2026-12-18T13:51:27Z"
   },
   "bc-opera-public-bug-bounty": {
    "first": "2026-11-08T20:29:03Z"
@@ -2206,9 +2206,6 @@
   "int-algemeendagblad": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-allegrobugbounty": {
-   "first": "2026-12-13T22:51:01Z"
-  },
   "int-arboniavdpprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2317,6 +2314,9 @@
   "int-excoscalebugbounty": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-fing": {
+   "first": "2026-12-18T13:51:27Z"
+  },
   "int-fluvius": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2377,6 +2377,9 @@
   "int-kilocodevulnerabilitydisclosureprogram": {
    "first": "2026-12-04T09:55:41Z"
   },
+  "int-website": {
+   "first": "2026-12-18T13:51:27Z"
+  },
   "int-kiwavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2402,9 +2405,6 @@
    "first": "2026-11-08T20:29:03Z"
   },
   "int-mobilevikings": {
-   "first": "2026-12-09T22:26:09Z"
-  },
-  "int-nvidiapublicbugbounty": {
    "first": "2026-12-09T22:26:09Z"
   },
   "int-nvidiavdp": {
@@ -2436,9 +2436,6 @@
   },
   "int-orbiavdp": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-pdqcomprivate": {
-   "first": "2026-12-16T17:57:13Z"
   },
   "int-partenaprofessionalvdp": {
    "first": "2026-12-15T03:36:14Z"
@@ -2487,6 +2484,9 @@
   },
   "int-sbbglobal": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-saltohomesolutions": {
+   "first": "2026-12-18T13:51:27Z"
   },
   "int-saltovulnerabilitydisclosure": {
    "first": "2026-11-08T20:29:03Z"
@@ -2548,6 +2548,9 @@
   "int-tweakers": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-uzleuven": {
+   "first": "2026-12-18T13:51:27Z"
+  },
   "int-ubisoftvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2556,9 +2559,6 @@
   },
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-upholdcom": {
-   "first": "2026-12-16T17:57:13Z"
   },
   "int-vdp-853": {
    "first": "2026-12-17T22:48:05Z"
@@ -2577,6 +2577,9 @@
   },
   "int-voivulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-wpenginebugbounty": {
+   "first": "2026-12-18T13:51:27Z"
   },
   "int-wpengine": {
    "first": "2026-11-08T20:29:03Z"
@@ -2792,7 +2795,6 @@
   "int-lansweeper1": "2026-12-12T00:29:28Z",
   "int-randstad": "2026-12-12T00:29:28Z",
   "int-vdp-873": "2026-12-12T00:29:28Z",
-  "int-wpenginebugbounty": "2026-12-12T00:29:28Z",
   "int-gulp": "2026-12-12T23:05:48Z",
   "int-tempo-team": "2026-12-12T23:05:48Z",
   "int-vdp-870": "2026-12-12T23:05:48Z",
@@ -2813,19 +2815,20 @@
   "h1-solidus": "2026-12-16T17:57:13Z",
   "h1-vectra-ai-vdp": "2026-12-17T00:56:24Z",
   "h1-godaddy-vdp": "2026-12-17T00:56:24Z",
-  "int-fing": "2026-12-17T00:56:24Z",
   "int-truelayer": "2026-12-17T00:56:24Z",
-  "int-uzleuven": "2026-12-17T00:56:24Z",
   "int-vdp-863": "2026-12-17T00:56:24Z",
   "bc-nemetschek": "2026-12-17T14:20:42Z",
   "int-altera": "2026-12-17T14:20:42Z",
-  "int-saltohomesolutions": "2026-12-17T14:20:42Z",
   "int-vdp-858": "2026-12-17T14:20:42Z",
   "h1-reddit": "2026-12-17T22:48:05Z",
   "int-cybersecuritycoalition": "2026-12-17T22:48:05Z",
-  "int-website": "2026-12-17T22:48:05Z",
   "int-ninjakiwigames": "2026-12-17T22:48:05Z",
-  "int-vdp-857": "2026-12-17T22:48:05Z"
+  "int-vdp-857": "2026-12-17T22:48:05Z",
+  "bc-craft-coders-marketplace-bug-bounty": "2026-12-18T13:51:27Z",
+  "int-allegrobugbounty": "2026-12-18T13:51:27Z",
+  "int-nvidiapublicbugbounty": "2026-12-18T13:51:27Z",
+  "int-pdqcomprivate": "2026-12-18T13:51:27Z",
+  "int-upholdcom": "2026-12-18T13:51:27Z"
  },
  "spotlight_history": [
   {
@@ -2878,6 +2881,6 @@
   }
  ],
  "last_weekly": "2026-12-12T23:05:48Z",
- "last_post": "2026-12-17T22:48:05Z",
- "last_run": "2026-12-17T22:48:05Z"
+ "last_post": "2026-12-18T13:51:27Z",
+ "last_run": "2026-12-18T13:51:27Z"
 }

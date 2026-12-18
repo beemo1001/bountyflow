@@ -24,6 +24,7 @@
   "bc-monash-university-bug-bounty": "2026-10-05",
   "bc-nemetschek-bulgaria": "2026-12-17",
   "bc-nord-security-managed-bug-bounty-engagement": "2026-11-18",
+  "bc-opensea-managed-bug-bounty-program-622": "2026-12-18",
   "bc-presago-marketplace-bug-bounty-program": "2026-09-24",
   "bc-revyz-marketplace-bug-bounty-program-": "2026-09-24",
   "bc-smart-guess-ehf-marketplace-bug-bounty-program-": "2026-10-15",
@@ -318,6 +319,7 @@
   "bc-onward-software-solutions-inc-marketplace-bug-bounty-program",
   "bc-openai",
   "bc-opensea-managed-bug-bounty-program",
+  "bc-opensea-managed-bug-bounty-program-622",
   "bc-opera-public-bug-bounty",
   "bc-opsgenie",
   "bc-optimizely",
@@ -1126,5 +1128,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-12-17T22:48:05Z"
+ "updated": "2026-12-18T13:51:27Z"
 }
