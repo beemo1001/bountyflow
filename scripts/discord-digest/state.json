@@ -1534,6 +1534,9 @@
   "bc-consensus-by-coindesk": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "bc-craft-coders-marketplace-bug-bounty": {
+   "first": "2026-12-18T22:46:27Z"
+  },
   "bc-creativas": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1866,9 +1869,6 @@
   },
   "bc-opensea-managed-bug-bounty-program": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "bc-opensea-managed-bug-bounty-program-622": {
-   "first": "2026-12-18T13:51:27Z"
   },
   "bc-opera-public-bug-bounty": {
    "first": "2026-11-08T20:29:03Z"
@@ -2377,9 +2377,6 @@
   "int-kilocodevulnerabilitydisclosureprogram": {
    "first": "2026-12-04T09:55:41Z"
   },
-  "int-website": {
-   "first": "2026-12-18T13:51:27Z"
-  },
   "int-kiwavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2548,9 +2545,6 @@
   "int-tweakers": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-uzleuven": {
-   "first": "2026-12-18T13:51:27Z"
-  },
   "int-ubisoftvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2560,8 +2554,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-853": {
-   "first": "2026-12-17T22:48:05Z"
+  "int-vdp-851": {
+   "first": "2026-12-18T22:46:27Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2577,9 +2571,6 @@
   },
   "int-voivulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-wpenginebugbounty": {
-   "first": "2026-12-18T13:51:27Z"
   },
   "int-wpengine": {
    "first": "2026-11-08T20:29:03Z"
@@ -2754,7 +2745,6 @@
   }
  },
  "gone": {
-  "int-veriffbugbounty": "2026-11-18T16:26:42Z",
   "int-vdp-872": "2026-11-19T01:12:59Z",
   "bc-fis-553": "2026-11-19T16:33:34Z",
   "h1-worldpay": "2026-11-20T16:08:46Z",
@@ -2824,11 +2814,15 @@
   "int-cybersecuritycoalition": "2026-12-17T22:48:05Z",
   "int-ninjakiwigames": "2026-12-17T22:48:05Z",
   "int-vdp-857": "2026-12-17T22:48:05Z",
-  "bc-craft-coders-marketplace-bug-bounty": "2026-12-18T13:51:27Z",
   "int-allegrobugbounty": "2026-12-18T13:51:27Z",
   "int-nvidiapublicbugbounty": "2026-12-18T13:51:27Z",
   "int-pdqcomprivate": "2026-12-18T13:51:27Z",
-  "int-upholdcom": "2026-12-18T13:51:27Z"
+  "int-upholdcom": "2026-12-18T13:51:27Z",
+  "bc-opensea-managed-bug-bounty-program-622": "2026-12-18T22:46:27Z",
+  "int-website": "2026-12-18T22:46:27Z",
+  "int-uzleuven": "2026-12-18T22:46:27Z",
+  "int-vdp-853": "2026-12-18T22:46:27Z",
+  "int-wpenginebugbounty": "2026-12-18T22:46:27Z"
  },
  "spotlight_history": [
   {
@@ -2881,6 +2875,6 @@
   }
  ],
  "last_weekly": "2026-12-12T23:05:48Z",
- "last_post": "2026-12-18T13:51:27Z",
- "last_run": "2026-12-18T13:51:27Z"
+ "last_post": "2026-12-18T22:46:27Z",
+ "last_run": "2026-12-18T22:46:27Z"
 }
