@@ -17,6 +17,7 @@
   "bc-elementor-bug-bounty-program-539": "2026-11-23",
   "bc-excentia-bug-bounty": "2026-10-09",
   "bc-fis-553": "2026-11-19",
+  "bc-fivetran-542": "2026-12-19",
   "bc-herocoders-apps": "2026-09-24",
   "bc-hypixel-studios-managed-bug-bounty-engagement": "2026-10-05",
   "bc-lively-apps-gmbh-marketplace-bug-bounty-program-": "2026-10-15",
@@ -96,6 +97,7 @@
   "int-truelayer": "2026-12-08",
   "int-upholdcom": "2026-11-09",
   "int-uzleuven": "2026-09-30",
+  "int-vdp-849": "2026-12-19",
   "int-vdp-851": "2026-12-18",
   "int-vdp-853": "2026-12-17",
   "int-vdp-857": "2026-12-17",
@@ -237,6 +239,7 @@
   "bc-fis",
   "bc-fis-553",
   "bc-fivetran",
+  "bc-fivetran-542",
   "bc-flourish",
   "bc-gearset-managed-bug-bounty",
   "bc-glassdoor-managed-bug-bounty-engagement",
@@ -1040,6 +1043,7 @@
   "int-usz-vdp",
   "int-uzleuven",
   "int-vdp",
+  "int-vdp-849",
   "int-vdp-851",
   "int-vdp-853",
   "int-vdp-857",
@@ -1130,5 +1134,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-12-18T22:46:27Z"
+ "updated": "2026-12-19T13:14:04Z"
 }

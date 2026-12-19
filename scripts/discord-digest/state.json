@@ -1135,9 +1135,6 @@
   "h1-quora": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-brave": {
-   "first": "2026-12-15T03:36:14Z"
-  },
   "h1-portswigger": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1630,6 +1627,9 @@
   "bc-fivetran": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "bc-fivetran-542": {
+   "first": "2026-12-19T13:14:04Z"
+  },
   "bc-flourish": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1796,9 +1796,6 @@
    "first": "2026-11-08T20:29:03Z"
   },
   "bc-mobilitystream-bug-bounty": {
-   "first": "2026-11-08T20:29:03Z"
-  },
-  "bc-monash-university-bug-bounty": {
    "first": "2026-11-08T20:29:03Z"
   },
   "bc-moneytree-kk": {
@@ -2341,9 +2338,6 @@
   "int-hex": {
    "first": "2026-12-02T04:27:39Z"
   },
-  "int-hostingersprintprogrampov": {
-   "first": "2026-12-16T17:57:13Z"
-  },
   "int-houseofhrvulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2554,8 +2548,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-851": {
-   "first": "2026-12-18T22:46:27Z"
+  "int-vdp-849": {
+   "first": "2026-12-19T13:14:04Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2745,7 +2739,6 @@
   }
  },
  "gone": {
-  "int-vdp-872": "2026-11-19T01:12:59Z",
   "bc-fis-553": "2026-11-19T16:33:34Z",
   "h1-worldpay": "2026-11-20T16:08:46Z",
   "h1-global-payments": "2026-11-20T16:08:46Z",
@@ -2822,7 +2815,11 @@
   "int-website": "2026-12-18T22:46:27Z",
   "int-uzleuven": "2026-12-18T22:46:27Z",
   "int-vdp-853": "2026-12-18T22:46:27Z",
-  "int-wpenginebugbounty": "2026-12-18T22:46:27Z"
+  "int-wpenginebugbounty": "2026-12-18T22:46:27Z",
+  "h1-brave": "2026-12-19T13:14:04Z",
+  "bc-monash-university-bug-bounty": "2026-12-19T13:14:04Z",
+  "int-hostingersprintprogrampov": "2026-12-19T13:14:04Z",
+  "int-vdp-851": "2026-12-19T13:14:04Z"
  },
  "spotlight_history": [
   {
@@ -2875,6 +2872,6 @@
   }
  ],
  "last_weekly": "2026-12-12T23:05:48Z",
- "last_post": "2026-12-18T22:46:27Z",
- "last_run": "2026-12-18T22:46:27Z"
+ "last_post": "2026-12-19T13:14:04Z",
+ "last_run": "2026-12-19T13:14:04Z"
 }
