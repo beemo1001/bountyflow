@@ -1333,6 +1333,9 @@
   "bc-agilis-lt-bug-bounty": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "bc-aiven-managed-bug-bounty": {
+   "first": "2026-12-20T13:17:42Z"
+  },
   "bc-akeles-marketplace-bug-bounty": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1653,9 +1656,6 @@
   },
   "bc-hypixel-studios-managed-bug-bounty-engagement": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "bc-hypixel-studios-managed-bug-bounty-engagement-551": {
-   "first": "2026-12-19T22:07:00Z"
   },
   "bc-ibotta": {
    "first": "2026-11-08T20:29:03Z"
@@ -2812,25 +2812,13 @@
   "h1-brave": "2026-12-19T13:14:04Z",
   "int-hostingersprintprogrampov": "2026-12-19T13:14:04Z",
   "int-vdp-851": "2026-12-19T13:14:04Z",
-  "bc-aiven-managed-bug-bounty": "2026-12-19T22:07:00Z",
   "bc-fivetran-542": "2026-12-19T22:07:00Z",
   "int-nmt": "2026-12-19T22:07:00Z",
   "int-saltohomesolutions": "2026-12-19T22:07:00Z",
-  "int-vdp-849": "2026-12-19T22:07:00Z"
+  "int-vdp-849": "2026-12-19T22:07:00Z",
+  "bc-hypixel-studios-managed-bug-bounty-engagement-551": "2026-12-20T13:17:42Z"
  },
  "spotlight_history": [
-  {
-   "id": "bc-t-mobile",
-   "at": "2026-11-15T23:22:49Z"
-  },
-  {
-   "id": "h1-8x8-bounty",
-   "at": "2026-11-15T23:22:49Z"
-  },
-  {
-   "id": "h1-indrive",
-   "at": "2026-11-15T23:22:49Z"
-  },
   {
    "id": "h1-mercadolibre",
    "at": "2026-11-24T04:18:11Z"
@@ -2866,9 +2854,21 @@
   {
    "id": "h1-flutteruki",
    "at": "2026-12-12T23:05:48Z"
+  },
+  {
+   "id": "h1-8x8-bounty",
+   "at": "2026-12-20T13:17:42Z"
+  },
+  {
+   "id": "h1-indrive",
+   "at": "2026-12-20T13:17:42Z"
+  },
+  {
+   "id": "h1-mercadolibre",
+   "at": "2026-12-20T13:17:42Z"
   }
  ],
- "last_weekly": "2026-12-12T23:05:48Z",
- "last_post": "2026-12-19T22:07:00Z",
- "last_run": "2026-12-19T22:07:00Z"
+ "last_weekly": "2026-12-20T13:17:42Z",
+ "last_post": "2026-12-20T13:17:42Z",
+ "last_run": "2026-12-20T13:17:42Z"
 }
