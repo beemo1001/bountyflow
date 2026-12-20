@@ -1156,6 +1156,9 @@
   "h1-wordpress": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "h1-gocd": {
+   "first": "2026-12-20T22:22:10Z"
+  },
   "h1-nextcloud": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2542,8 +2545,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-847": {
-   "first": "2026-12-19T22:07:00Z"
+  "int-vdp-848": {
+   "first": "2026-12-20T22:22:10Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2733,8 +2736,6 @@
   }
  },
  "gone": {
-  "h1-worldpay": "2026-11-20T16:08:46Z",
-  "h1-global-payments": "2026-11-20T16:08:46Z",
   "int-water-link": "2026-11-21T00:47:39Z",
   "bc-okapya": "2026-11-21T15:21:52Z",
   "bc-elementor-bug-bounty-program-539": "2026-11-23T19:14:25Z",
@@ -2816,7 +2817,8 @@
   "int-nmt": "2026-12-19T22:07:00Z",
   "int-saltohomesolutions": "2026-12-19T22:07:00Z",
   "int-vdp-849": "2026-12-19T22:07:00Z",
-  "bc-hypixel-studios-managed-bug-bounty-engagement-551": "2026-12-20T13:17:42Z"
+  "bc-hypixel-studios-managed-bug-bounty-engagement-551": "2026-12-20T13:17:42Z",
+  "int-vdp-847": "2026-12-20T22:22:10Z"
  },
  "spotlight_history": [
   {
@@ -2869,6 +2871,6 @@
   }
  ],
  "last_weekly": "2026-12-20T13:17:42Z",
- "last_post": "2026-12-20T13:17:42Z",
- "last_run": "2026-12-20T13:17:42Z"
+ "last_post": "2026-12-20T22:22:10Z",
+ "last_run": "2026-12-20T22:22:10Z"
 }
