@@ -83,6 +83,7 @@
   "int-flywirevulnerabilitydiscloseprogram": "2026-11-09",
   "int-hex": "2026-12-02",
   "int-hostingersprintprogrampov": "2026-12-16",
+  "int-insiderinc": "2026-12-21",
   "int-kilocodevulnerabilitydisclosureprogram": "2026-12-04",
   "int-lightsparkpublicbugbounty": "2026-11-04",
   "int-matecovdp": "2026-10-01",
@@ -972,6 +973,7 @@
   "int-ing-responsible-disclosure",
   "int-innogames",
   "int-innovapost",
+  "int-insiderinc",
   "int-intelvulnerabilitydisclosureprogram",
   "int-intergamma",
   "int-intigriti",
@@ -1142,5 +1144,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-12-20T22:22:10Z"
+ "updated": "2026-12-21T16:51:57Z"
 }
