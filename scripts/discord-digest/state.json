@@ -1297,6 +1297,9 @@
   "bc-coindesk-data-data-api-": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "bc-coindesk-data-data-api--432": {
+   "first": "2026-12-22T14:59:10Z"
+  },
   "bc-findout-infovis-ab-marketplace-bug-bounty-program": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1551,6 +1554,9 @@
   },
   "bc-devsamurai": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "bc-devsamurai-518": {
+   "first": "2026-12-22T14:59:10Z"
   },
   "bc-digital-rose-s-marketplace-bug-bounty": {
    "first": "2026-11-08T20:29:03Z"
@@ -1948,9 +1954,6 @@
   "bc-rea-group-realestate-com-au-realcommercial-com-au-property-com-au": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "bc-recorded-future-public-managed-bug-bounty-engagement": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "bc-rec-room-video-games": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2015,9 +2018,6 @@
    "first": "2026-11-08T20:29:03Z"
   },
   "bc-skyscanner": {
-   "first": "2026-11-08T20:29:03Z"
-  },
-  "bc-electroneum-smart-chain-etn-sc-evm-compatible-blockchain": {
    "first": "2026-11-08T20:29:03Z"
   },
   "bc-snapnames-bug-bounty": {
@@ -2116,9 +2116,6 @@
   "bc-under-armour-corporate": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "bc-unisys-managed-bug-bounty-engagement": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "bc-unity-technologies": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2193,6 +2190,9 @@
   },
   "int-algemeendagblad": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-allegrobugbounty": {
+   "first": "2026-12-22T14:59:10Z"
   },
   "int-arboniavdpprogram": {
    "first": "2026-11-08T20:29:03Z"
@@ -2329,9 +2329,6 @@
   "int-hex": {
    "first": "2026-12-02T04:27:39Z"
   },
-  "int-hostingersprintprogrampov": {
-   "first": "2026-12-22T01:23:47Z"
-  },
   "int-houseofhrvulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2374,6 +2371,9 @@
   "int-kruidvat": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-lansweeper1": {
+   "first": "2026-12-22T14:59:10Z"
+  },
   "int-libelle": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2394,6 +2394,9 @@
   },
   "int-mobilevikings": {
    "first": "2026-12-09T22:26:09Z"
+  },
+  "int-nvidiapublicbugbounty": {
+   "first": "2026-12-22T14:59:10Z"
   },
   "int-nvidiavdp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2424,9 +2427,6 @@
   },
   "int-orbiavdp": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-partenaprofessionalvdp": {
-   "first": "2026-12-15T03:36:14Z"
   },
   "int-peoplecert": {
    "first": "2026-11-08T20:29:03Z"
@@ -2521,6 +2521,9 @@
   "int-trouw": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-truelayer": {
+   "first": "2026-12-22T14:59:10Z"
+  },
   "int-truelayervdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2536,8 +2539,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-845": {
-   "first": "2026-12-22T01:23:47Z"
+  "int-vdp-846": {
+   "first": "2026-12-22T14:59:10Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2758,7 +2761,6 @@
   "h1-itau-unibanco": "2026-12-11T00:09:51Z",
   "int-skodaautoprivatebugbountyprogram": "2026-12-11T00:09:51Z",
   "int-bmc": "2026-12-12T00:29:28Z",
-  "int-lansweeper1": "2026-12-12T00:29:28Z",
   "int-randstad": "2026-12-12T00:29:28Z",
   "int-vdp-873": "2026-12-12T00:29:28Z",
   "int-gulp": "2026-12-12T23:05:48Z",
@@ -2781,7 +2783,6 @@
   "h1-solidus": "2026-12-16T17:57:13Z",
   "h1-vectra-ai-vdp": "2026-12-17T00:56:24Z",
   "h1-godaddy-vdp": "2026-12-17T00:56:24Z",
-  "int-truelayer": "2026-12-17T00:56:24Z",
   "int-vdp-863": "2026-12-17T00:56:24Z",
   "bc-nemetschek": "2026-12-17T14:20:42Z",
   "int-altera": "2026-12-17T14:20:42Z",
@@ -2790,7 +2791,6 @@
   "int-cybersecuritycoalition": "2026-12-17T22:48:05Z",
   "int-ninjakiwigames": "2026-12-17T22:48:05Z",
   "int-vdp-857": "2026-12-17T22:48:05Z",
-  "int-nvidiapublicbugbounty": "2026-12-18T13:51:27Z",
   "bc-opensea-managed-bug-bounty-program-622": "2026-12-18T22:46:27Z",
   "int-uzleuven": "2026-12-18T22:46:27Z",
   "int-vdp-853": "2026-12-18T22:46:27Z",
@@ -2808,11 +2808,16 @@
   "h1-fanduel-vdp": "2026-12-22T01:23:47Z",
   "h1-fanduel": "2026-12-22T01:23:47Z",
   "h1-uber": "2026-12-22T01:23:47Z",
-  "int-allegrobugbounty": "2026-12-22T01:23:47Z",
   "int-pdqcomprivate": "2026-12-22T01:23:47Z",
   "int-saltohomesolutions": "2026-12-22T01:23:47Z",
   "int-upholdcom": "2026-12-22T01:23:47Z",
-  "int-vdp-848": "2026-12-22T01:23:47Z"
+  "int-vdp-848": "2026-12-22T01:23:47Z",
+  "bc-recorded-future-public-managed-bug-bounty-engagement": "2026-12-22T14:59:10Z",
+  "bc-electroneum-smart-chain-etn-sc-evm-compatible-blockchain": "2026-12-22T14:59:10Z",
+  "bc-unisys-managed-bug-bounty-engagement": "2026-12-22T14:59:10Z",
+  "int-hostingersprintprogrampov": "2026-12-22T14:59:10Z",
+  "int-partenaprofessionalvdp": "2026-12-22T14:59:10Z",
+  "int-vdp-845": "2026-12-22T14:59:10Z"
  },
  "spotlight_history": [
   {
@@ -2865,6 +2870,6 @@
   }
  ],
  "last_weekly": "2026-12-20T13:17:42Z",
- "last_post": "2026-12-22T01:23:47Z",
- "last_run": "2026-12-22T01:23:47Z"
+ "last_post": "2026-12-22T14:59:10Z",
+ "last_run": "2026-12-22T14:59:10Z"
 }

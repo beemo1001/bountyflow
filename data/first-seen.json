@@ -10,10 +10,12 @@
   "bc-bloompeak-s-bug-bounty": "2026-10-01",
   "bc-bytera-marketplace-managed-bug-bounty-engagement": "2026-11-04",
   "bc-capable-for-confluence-managed-bug-bounty-engagement": "2026-12-16",
+  "bc-coindesk-data-data-api--432": "2026-12-22",
   "bc-cvent-bug-bounty-": "2026-10-09",
   "bc-decadis-ag": "2026-10-09",
   "bc-dell-technologies-application-bug-bounty": "2026-09-24",
   "bc-deview-studios-marketplace-managed-bug-bounty-engagement": "2026-09-24",
+  "bc-devsamurai-518": "2026-12-22",
   "bc-elementor-bug-bounty-program-539": "2026-11-23",
   "bc-excentia-bug-bounty": "2026-10-09",
   "bc-fis-553": "2026-11-19",
@@ -101,6 +103,7 @@
   "int-upholdcom": "2026-11-09",
   "int-uzleuven": "2026-09-30",
   "int-vdp-845": "2026-12-22",
+  "int-vdp-846": "2026-12-22",
   "int-vdp-847": "2026-12-19",
   "int-vdp-848": "2026-12-20",
   "int-vdp-849": "2026-12-19",
@@ -206,6 +209,7 @@
   "bc-codefortynine",
   "bc-coindesk-com",
   "bc-coindesk-data-data-api-",
+  "bc-coindesk-data-data-api--432",
   "bc-coindesk-mobile",
   "bc-colined",
   "bc-comcast-xfinity-bug-bounty",
@@ -221,6 +225,7 @@
   "bc-deview-studios-marketplace-managed-bug-bounty-engagement",
   "bc-deviniti",
   "bc-devsamurai",
+  "bc-devsamurai-518",
   "bc-digital-rose-s-marketplace-bug-bounty",
   "bc-directly",
   "bc-dutch-beginners-zzp-marketplace-managed-bug-bounty-engagement",
@@ -1053,6 +1058,7 @@
   "int-uzleuven",
   "int-vdp",
   "int-vdp-845",
+  "int-vdp-846",
   "int-vdp-847",
   "int-vdp-848",
   "int-vdp-849",
@@ -1146,5 +1152,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-12-22T01:23:47Z"
+ "updated": "2026-12-22T14:59:10Z"
 }
