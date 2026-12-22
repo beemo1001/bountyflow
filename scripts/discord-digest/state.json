@@ -286,9 +286,6 @@
   "h1-varonis": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-ion": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "h1-unico-idtech": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -296,9 +293,6 @@
    "first": "2026-11-08T20:29:03Z"
   },
   "h1-tomtom": {
-   "first": "2026-11-08T20:29:03Z"
-  },
-  "h1-fanduel-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
   "h1-singlestore": {
@@ -949,9 +943,6 @@
   "h1-fronthq": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-fanduel": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "h1-creditkarma": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1132,6 +1123,9 @@
   "h1-quora": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "h1-brave": {
+   "first": "2026-12-22T01:23:47Z"
+  },
   "h1-portswigger": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1250,9 +1244,6 @@
    "first": "2026-11-08T20:29:03Z"
   },
   "h1-priceline": {
-   "first": "2026-11-08T20:29:03Z"
-  },
-  "h1-uber": {
    "first": "2026-11-08T20:29:03Z"
   },
   "h1-yelp": {
@@ -2203,9 +2194,6 @@
   "int-algemeendagblad": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-allegrobugbounty": {
-   "first": "2026-12-21T16:51:57Z"
-  },
   "int-arboniavdpprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2220,6 +2208,9 @@
   },
   "int-attentiavdp": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-nmt": {
+   "first": "2026-12-22T01:23:47Z"
   },
   "int-axelspringersevulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
@@ -2317,6 +2308,9 @@
   "int-fluvius": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-flywirevulnerabilitydiscloseprogram": {
+   "first": "2026-12-22T01:23:47Z"
+  },
   "int-grafanalabsvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2334,6 +2328,9 @@
   },
   "int-hex": {
    "first": "2026-12-02T04:27:39Z"
+  },
+  "int-hostingersprintprogrampov": {
+   "first": "2026-12-22T01:23:47Z"
   },
   "int-houseofhrvulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
@@ -2367,6 +2364,9 @@
   },
   "int-kilocodevulnerabilitydisclosureprogram": {
    "first": "2026-12-04T09:55:41Z"
+  },
+  "int-website": {
+   "first": "2026-12-22T01:23:47Z"
   },
   "int-kiwavdp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2425,9 +2425,6 @@
   "int-orbiavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-pdqcomprivate": {
-   "first": "2026-12-21T16:51:57Z"
-  },
   "int-partenaprofessionalvdp": {
    "first": "2026-12-15T03:36:14Z"
   },
@@ -2475,9 +2472,6 @@
   },
   "int-sbbglobal": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-saltohomesolutions": {
-   "first": "2026-12-21T16:51:57Z"
   },
   "int-saltovulnerabilitydisclosure": {
    "first": "2026-11-08T20:29:03Z"
@@ -2542,11 +2536,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-upholdcom": {
-   "first": "2026-12-21T16:51:57Z"
-  },
-  "int-vdp-848": {
-   "first": "2026-12-20T22:22:10Z"
+  "int-vdp-845": {
+   "first": "2026-12-22T01:23:47Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2801,23 +2792,27 @@
   "int-vdp-857": "2026-12-17T22:48:05Z",
   "int-nvidiapublicbugbounty": "2026-12-18T13:51:27Z",
   "bc-opensea-managed-bug-bounty-program-622": "2026-12-18T22:46:27Z",
-  "int-website": "2026-12-18T22:46:27Z",
   "int-uzleuven": "2026-12-18T22:46:27Z",
   "int-vdp-853": "2026-12-18T22:46:27Z",
   "int-wpenginebugbounty": "2026-12-18T22:46:27Z",
-  "h1-brave": "2026-12-19T13:14:04Z",
-  "int-hostingersprintprogrampov": "2026-12-19T13:14:04Z",
   "int-vdp-851": "2026-12-19T13:14:04Z",
   "bc-fivetran-542": "2026-12-19T22:07:00Z",
-  "int-nmt": "2026-12-19T22:07:00Z",
   "int-vdp-849": "2026-12-19T22:07:00Z",
   "bc-hypixel-studios-managed-bug-bounty-engagement-551": "2026-12-20T13:17:42Z",
   "int-vdp-847": "2026-12-20T22:22:10Z",
   "h1-klarna": "2026-12-21T16:51:57Z",
   "int-fing": "2026-12-21T16:51:57Z",
-  "int-flywirevulnerabilitydiscloseprogram": "2026-12-21T16:51:57Z",
   "int-simscale": "2026-12-21T16:51:57Z",
-  "int-sqillscorporatewebsite": "2026-12-21T16:51:57Z"
+  "int-sqillscorporatewebsite": "2026-12-21T16:51:57Z",
+  "h1-ion": "2026-12-22T01:23:47Z",
+  "h1-fanduel-vdp": "2026-12-22T01:23:47Z",
+  "h1-fanduel": "2026-12-22T01:23:47Z",
+  "h1-uber": "2026-12-22T01:23:47Z",
+  "int-allegrobugbounty": "2026-12-22T01:23:47Z",
+  "int-pdqcomprivate": "2026-12-22T01:23:47Z",
+  "int-saltohomesolutions": "2026-12-22T01:23:47Z",
+  "int-upholdcom": "2026-12-22T01:23:47Z",
+  "int-vdp-848": "2026-12-22T01:23:47Z"
  },
  "spotlight_history": [
   {
@@ -2870,6 +2865,6 @@
   }
  ],
  "last_weekly": "2026-12-20T13:17:42Z",
- "last_post": "2026-12-21T16:51:57Z",
- "last_run": "2026-12-21T16:51:57Z"
+ "last_post": "2026-12-22T01:23:47Z",
+ "last_run": "2026-12-22T01:23:47Z"
 }
