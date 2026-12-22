@@ -670,9 +670,6 @@
   "h1-nominet": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-zebra-vdp": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "h1-fiserv": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1093,9 +1090,6 @@
   "h1-dyson": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-weblate": {
-   "first": "2026-12-07T20:45:56Z"
-  },
   "h1-disclosure-assistance": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1296,9 +1290,6 @@
   },
   "bc-coindesk-data-data-api-": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "bc-coindesk-data-data-api--432": {
-   "first": "2026-12-22T14:59:10Z"
   },
   "bc-findout-infovis-ab-marketplace-bug-bounty-program": {
    "first": "2026-11-08T20:29:03Z"
@@ -1554,9 +1545,6 @@
   },
   "bc-devsamurai": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "bc-devsamurai-518": {
-   "first": "2026-12-22T14:59:10Z"
   },
   "bc-digital-rose-s-marketplace-bug-bounty": {
    "first": "2026-11-08T20:29:03Z"
@@ -1954,6 +1942,9 @@
   "bc-rea-group-realestate-com-au-realcommercial-com-au-property-com-au": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "bc-recorded-future-public-managed-bug-bounty-engagement": {
+   "first": "2026-12-22T23:49:42Z"
+  },
   "bc-rec-room-video-games": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2005,6 +1996,9 @@
   "bc-simplisafe-managed-bug-bounty-engagement": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "bc-skin-club-managed-public-bug-bounty-engagement": {
+   "first": "2026-12-22T23:49:42Z"
+  },
   "bc-skroutz-public-managed-bug-bounty": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2019,6 +2013,9 @@
   },
   "bc-skyscanner": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "bc-electroneum-smart-chain-etn-sc-evm-compatible-blockchain": {
+   "first": "2026-12-22T23:49:42Z"
   },
   "bc-snapnames-bug-bounty": {
    "first": "2026-11-08T20:29:03Z"
@@ -2329,6 +2326,9 @@
   "int-hex": {
    "first": "2026-12-02T04:27:39Z"
   },
+  "int-hostingersprintprogrampov": {
+   "first": "2026-12-22T23:49:42Z"
+  },
   "int-houseofhrvulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2394,9 +2394,6 @@
   },
   "int-mobilevikings": {
    "first": "2026-12-09T22:26:09Z"
-  },
-  "int-nvidiapublicbugbounty": {
-   "first": "2026-12-22T14:59:10Z"
   },
   "int-nvidiavdp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2473,6 +2470,9 @@
   "int-sbbglobal": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-saltohomesolutions": {
+   "first": "2026-12-22T23:49:42Z"
+  },
   "int-saltovulnerabilitydisclosure": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2521,9 +2521,6 @@
   "int-trouw": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-truelayer": {
-   "first": "2026-12-22T14:59:10Z"
-  },
   "int-truelayervdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2539,8 +2536,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-846": {
-   "first": "2026-12-22T14:59:10Z"
+  "int-vdp-845": {
+   "first": "2026-12-22T23:49:42Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2662,9 +2659,6 @@
   "ywh-moneybox-bug-bounty": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "ywh-otto-de-bug-bounty": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "ywh-ovh": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2696,9 +2690,6 @@
    "first": "2026-11-08T20:29:03Z"
   },
   "ywh-swiss-post-evoting": {
-   "first": "2026-11-08T20:29:03Z"
-  },
-  "ywh-teamviewer-bounty-program": {
    "first": "2026-11-08T20:29:03Z"
   },
   "ywh-telenor-sweden-public-bug-bounty-program": {
@@ -2809,15 +2800,19 @@
   "h1-fanduel": "2026-12-22T01:23:47Z",
   "h1-uber": "2026-12-22T01:23:47Z",
   "int-pdqcomprivate": "2026-12-22T01:23:47Z",
-  "int-saltohomesolutions": "2026-12-22T01:23:47Z",
   "int-upholdcom": "2026-12-22T01:23:47Z",
   "int-vdp-848": "2026-12-22T01:23:47Z",
-  "bc-recorded-future-public-managed-bug-bounty-engagement": "2026-12-22T14:59:10Z",
-  "bc-electroneum-smart-chain-etn-sc-evm-compatible-blockchain": "2026-12-22T14:59:10Z",
   "bc-unisys-managed-bug-bounty-engagement": "2026-12-22T14:59:10Z",
-  "int-hostingersprintprogrampov": "2026-12-22T14:59:10Z",
   "int-partenaprofessionalvdp": "2026-12-22T14:59:10Z",
-  "int-vdp-845": "2026-12-22T14:59:10Z"
+  "h1-zebra-vdp": "2026-12-22T23:49:42Z",
+  "h1-weblate": "2026-12-22T23:49:42Z",
+  "bc-coindesk-data-data-api--432": "2026-12-22T23:49:42Z",
+  "bc-devsamurai-518": "2026-12-22T23:49:42Z",
+  "int-nvidiapublicbugbounty": "2026-12-22T23:49:42Z",
+  "int-truelayer": "2026-12-22T23:49:42Z",
+  "int-vdp-846": "2026-12-22T23:49:42Z",
+  "ywh-otto-de-bug-bounty": "2026-12-22T23:49:42Z",
+  "ywh-teamviewer-bounty-program": "2026-12-22T23:49:42Z"
  },
  "spotlight_history": [
   {
@@ -2870,6 +2865,6 @@
   }
  ],
  "last_weekly": "2026-12-20T13:17:42Z",
- "last_post": "2026-12-22T14:59:10Z",
- "last_run": "2026-12-22T14:59:10Z"
+ "last_post": "2026-12-22T23:49:42Z",
+ "last_run": "2026-12-22T23:49:42Z"
 }
