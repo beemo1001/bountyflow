@@ -2362,9 +2362,6 @@
   "int-kilocodevulnerabilitydisclosureprogram": {
    "first": "2026-12-04T09:55:41Z"
   },
-  "int-website": {
-   "first": "2026-12-22T01:23:47Z"
-  },
   "int-kiwavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2395,6 +2392,9 @@
   "int-mobilevikings": {
    "first": "2026-12-09T22:26:09Z"
   },
+  "int-monzopublicbugbountyprogram": {
+   "first": "2026-12-23T14:52:53Z"
+  },
   "int-nvidiavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2423,9 +2423,6 @@
    "first": "2026-11-08T20:29:03Z"
   },
   "int-orbiavdp": {
-   "first": "2026-11-08T20:29:03Z"
-  },
-  "int-peoplecert": {
    "first": "2026-11-08T20:29:03Z"
   },
   "int-personio": {
@@ -2469,9 +2466,6 @@
   },
   "int-sbbglobal": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-saltohomesolutions": {
-   "first": "2026-12-22T23:49:42Z"
   },
   "int-saltovulnerabilitydisclosure": {
    "first": "2026-11-08T20:29:03Z"
@@ -2521,6 +2515,9 @@
   "int-trouw": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-truelayer": {
+   "first": "2026-12-23T14:52:53Z"
+  },
   "int-truelayervdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2530,14 +2527,14 @@
   "int-ubisoftvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-universityofbaselvdp": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-845": {
-   "first": "2026-12-22T23:49:42Z"
+  "int-upholdcom": {
+   "first": "2026-12-23T14:52:53Z"
+  },
+  "int-vdp-844": {
+   "first": "2026-12-23T14:52:53Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2739,7 +2736,6 @@
   "h1-northerntechhq": "2026-12-05T01:46:59Z",
   "h1-x": "2026-12-05T01:46:59Z",
   "int-vdp-869": "2026-12-05T01:46:59Z",
-  "int-monzopublicbugbountyprogram": "2026-12-06T16:22:15Z",
   "int-vdp-866": "2026-12-06T16:22:15Z",
   "int-vdp-865": "2026-12-07T01:12:24Z",
   "bc-hpe-networking-product-public-program": "2026-12-07T20:45:56Z",
@@ -2800,7 +2796,6 @@
   "h1-fanduel": "2026-12-22T01:23:47Z",
   "h1-uber": "2026-12-22T01:23:47Z",
   "int-pdqcomprivate": "2026-12-22T01:23:47Z",
-  "int-upholdcom": "2026-12-22T01:23:47Z",
   "int-vdp-848": "2026-12-22T01:23:47Z",
   "bc-unisys-managed-bug-bounty-engagement": "2026-12-22T14:59:10Z",
   "int-partenaprofessionalvdp": "2026-12-22T14:59:10Z",
@@ -2809,10 +2804,14 @@
   "bc-coindesk-data-data-api--432": "2026-12-22T23:49:42Z",
   "bc-devsamurai-518": "2026-12-22T23:49:42Z",
   "int-nvidiapublicbugbounty": "2026-12-22T23:49:42Z",
-  "int-truelayer": "2026-12-22T23:49:42Z",
   "int-vdp-846": "2026-12-22T23:49:42Z",
   "ywh-otto-de-bug-bounty": "2026-12-22T23:49:42Z",
-  "ywh-teamviewer-bounty-program": "2026-12-22T23:49:42Z"
+  "ywh-teamviewer-bounty-program": "2026-12-22T23:49:42Z",
+  "int-website": "2026-12-23T14:52:53Z",
+  "int-peoplecert": "2026-12-23T14:52:53Z",
+  "int-saltohomesolutions": "2026-12-23T14:52:53Z",
+  "int-universityofbaselvdp": "2026-12-23T14:52:53Z",
+  "int-vdp-845": "2026-12-23T14:52:53Z"
  },
  "spotlight_history": [
   {
@@ -2865,6 +2864,6 @@
   }
  ],
  "last_weekly": "2026-12-20T13:17:42Z",
- "last_post": "2026-12-22T23:49:42Z",
- "last_run": "2026-12-22T23:49:42Z"
+ "last_post": "2026-12-23T14:52:53Z",
+ "last_run": "2026-12-23T14:52:53Z"
 }
