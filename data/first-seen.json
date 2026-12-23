@@ -24,6 +24,7 @@
   "bc-hypixel-studios-managed-bug-bounty-engagement": "2026-10-05",
   "bc-hypixel-studios-managed-bug-bounty-engagement-551": "2026-12-19",
   "bc-lively-apps-gmbh-marketplace-bug-bounty-program-": "2026-10-15",
+  "bc-marketplace-expert-sl-583": "2026-12-23",
   "bc-meetical": "2026-10-01",
   "bc-monash-university-bug-bounty": "2026-10-05",
   "bc-nemetschek-bulgaria": "2026-12-17",
@@ -103,6 +104,7 @@
   "int-truelayer": "2026-12-08",
   "int-upholdcom": "2026-11-09",
   "int-uzleuven": "2026-09-30",
+  "int-vdp-837": "2026-12-23",
   "int-vdp-844": "2026-12-23",
   "int-vdp-845": "2026-12-22",
   "int-vdp-846": "2026-12-22",
@@ -303,6 +305,7 @@
   "bc-majid-al-futtaim-properties",
   "bc-majid-al-futtaim-retail",
   "bc-marketplace-expert-sl",
+  "bc-marketplace-expert-sl-583",
   "bc-marvelution",
   "bc-mastercard-public-bug-bounty-",
   "bc-matlab-online-ongoing-bug-bounty-engagement",
@@ -1060,6 +1063,7 @@
   "int-usz-vdp",
   "int-uzleuven",
   "int-vdp",
+  "int-vdp-837",
   "int-vdp-844",
   "int-vdp-845",
   "int-vdp-846",
@@ -1156,5 +1160,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-12-23T14:52:53Z"
+ "updated": "2026-12-23T23:44:10Z"
 }
