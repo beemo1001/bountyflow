@@ -1081,9 +1081,6 @@
   "h1-stellar": {
    "first": "2026-12-11T00:09:51Z"
   },
-  "h1-dyson": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "h1-disclosure-assistance": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1110,9 +1107,6 @@
   },
   "h1-quora": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "h1-brave": {
-   "first": "2026-12-22T01:23:47Z"
   },
   "h1-portswigger": {
    "first": "2026-11-08T20:29:03Z"
@@ -2350,9 +2344,6 @@
   "int-kilocodevulnerabilitydisclosureprogram": {
    "first": "2026-12-04T09:55:41Z"
   },
-  "int-website": {
-   "first": "2026-12-24T14:50:11Z"
-  },
   "int-kiwavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2383,9 +2374,6 @@
   "int-monzopublicbugbountyprogram": {
    "first": "2026-12-24T14:50:11Z"
   },
-  "int-nvidiapublicbugbounty": {
-   "first": "2026-12-23T23:44:10Z"
-  },
   "int-nvidiavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2415,9 +2403,6 @@
   },
   "int-orbiavdp": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-personio": {
-   "first": "2026-12-15T03:36:14Z"
   },
   "int-portofantwerp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2463,9 +2448,6 @@
   },
   "int-signicatresponsibledisclosure": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-skodaautoprivatebugbountyprogram": {
-   "first": "2026-12-24T14:50:11Z"
   },
   "int-socialdeal": {
    "first": "2026-11-08T20:29:03Z"
@@ -2521,8 +2503,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-840": {
-   "first": "2026-12-24T14:50:11Z"
+  "int-vdp-834": {
+   "first": "2026-12-24T23:27:33Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2706,8 +2688,6 @@
   }
  },
  "gone": {
-  "h1-oasisprotocol": "2026-11-24T18:53:10Z",
-  "int-challenge1126": "2026-11-24T18:53:10Z",
   "h1-publitas": "2026-11-25T17:57:54Z",
   "int-vdp-874": "2026-11-26T02:12:11Z",
   "h1-mondelez": "2026-11-26T17:42:43Z",
@@ -2806,7 +2786,14 @@
   "h1-omise": "2026-12-24T14:50:11Z",
   "bc-marketplace-expert-sl-583": "2026-12-24T14:50:11Z",
   "bc-skin-club-managed-public-bug-bounty-engagement": "2026-12-24T14:50:11Z",
-  "int-vdp-837": "2026-12-24T14:50:11Z"
+  "int-vdp-837": "2026-12-24T14:50:11Z",
+  "h1-dyson": "2026-12-24T23:27:33Z",
+  "h1-brave": "2026-12-24T23:27:33Z",
+  "int-website": "2026-12-24T23:27:33Z",
+  "int-nvidiapublicbugbounty": "2026-12-24T23:27:33Z",
+  "int-personio": "2026-12-24T23:27:33Z",
+  "int-skodaautoprivatebugbountyprogram": "2026-12-24T23:27:33Z",
+  "int-vdp-840": "2026-12-24T23:27:33Z"
  },
  "spotlight_history": [
   {
@@ -2859,6 +2846,6 @@
   }
  ],
  "last_weekly": "2026-12-20T13:17:42Z",
- "last_post": "2026-12-24T14:50:11Z",
- "last_run": "2026-12-24T14:50:11Z"
+ "last_post": "2026-12-24T23:27:33Z",
+ "last_run": "2026-12-24T23:27:33Z"
 }
