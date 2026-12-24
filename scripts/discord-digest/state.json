@@ -64,9 +64,6 @@
   "h1-discover-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-gogo-vdp": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "h1-live-nation": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1075,9 +1072,6 @@
   "h1-bumble": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-omise": {
-   "first": "2026-12-08T19:31:13Z"
-  },
   "h1-spotify": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1335,6 +1329,9 @@
   },
   "bc-appsvio-marketplace-bug-bounty": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "bc-arlo-cash-rewards": {
+   "first": "2026-12-24T14:50:11Z"
   },
   "bc-asana": {
    "first": "2026-11-08T20:29:03Z"
@@ -1750,9 +1747,6 @@
   "bc-marketplace-expert-sl": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "bc-marketplace-expert-sl-583": {
-   "first": "2026-12-23T23:44:10Z"
-  },
   "bc-marvelution": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1993,8 +1987,8 @@
   "bc-simplisafe-managed-bug-bounty-engagement": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "bc-skin-club-managed-public-bug-bounty-engagement": {
-   "first": "2026-12-22T23:49:42Z"
+  "bc-skin-club": {
+   "first": "2026-12-24T14:50:11Z"
   },
   "bc-skroutz-public-managed-bug-bounty": {
    "first": "2026-11-08T20:29:03Z"
@@ -2185,6 +2179,9 @@
   "int-algemeendagblad": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-allegrobugbounty": {
+   "first": "2026-12-24T14:50:11Z"
+  },
   "int-arboniavdpprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2278,6 +2275,9 @@
   "int-dropbox-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-dstnybugbounty": {
+   "first": "2026-12-24T14:50:11Z"
+  },
   "int-dutchlotteryvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2350,6 +2350,9 @@
   "int-kilocodevulnerabilitydisclosureprogram": {
    "first": "2026-12-04T09:55:41Z"
   },
+  "int-website": {
+   "first": "2026-12-24T14:50:11Z"
+  },
   "int-kiwavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2376,6 +2379,9 @@
   },
   "int-mobilevikings": {
    "first": "2026-12-09T22:26:09Z"
+  },
+  "int-monzopublicbugbountyprogram": {
+   "first": "2026-12-24T14:50:11Z"
   },
   "int-nvidiapublicbugbounty": {
    "first": "2026-12-23T23:44:10Z"
@@ -2458,6 +2464,9 @@
   "int-signicatresponsibledisclosure": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-skodaautoprivatebugbountyprogram": {
+   "first": "2026-12-24T14:50:11Z"
+  },
   "int-socialdeal": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2512,8 +2521,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-837": {
-   "first": "2026-12-23T23:44:10Z"
+  "int-vdp-840": {
+   "first": "2026-12-24T14:50:11Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2724,7 +2733,6 @@
   "int-vdp-867": "2026-12-09T22:26:09Z",
   "ywh-sogexia": "2026-12-09T22:26:09Z",
   "h1-itau-unibanco": "2026-12-11T00:09:51Z",
-  "int-skodaautoprivatebugbountyprogram": "2026-12-11T00:09:51Z",
   "int-bmc": "2026-12-12T00:29:28Z",
   "int-randstad": "2026-12-12T00:29:28Z",
   "int-vdp-873": "2026-12-12T00:29:28Z",
@@ -2784,21 +2792,21 @@
   "int-vdp-846": "2026-12-22T23:49:42Z",
   "ywh-otto-de-bug-bounty": "2026-12-22T23:49:42Z",
   "ywh-teamviewer-bounty-program": "2026-12-22T23:49:42Z",
-  "int-website": "2026-12-23T14:52:53Z",
   "int-peoplecert": "2026-12-23T14:52:53Z",
   "int-saltohomesolutions": "2026-12-23T14:52:53Z",
   "int-universityofbaselvdp": "2026-12-23T14:52:53Z",
   "int-vdp-845": "2026-12-23T14:52:53Z",
   "h1-slack": "2026-12-23T23:44:10Z",
-  "bc-arlo-cash-rewards": "2026-12-23T23:44:10Z",
-  "int-allegrobugbounty": "2026-12-23T23:44:10Z",
-  "int-dstnybugbounty": "2026-12-23T23:44:10Z",
   "int-hostingersprintprogrampov": "2026-12-23T23:44:10Z",
   "int-lansweeper1": "2026-12-23T23:44:10Z",
-  "int-monzopublicbugbountyprogram": "2026-12-23T23:44:10Z",
   "int-truelayer": "2026-12-23T23:44:10Z",
   "int-upholdcom": "2026-12-23T23:44:10Z",
-  "int-vdp-844": "2026-12-23T23:44:10Z"
+  "int-vdp-844": "2026-12-23T23:44:10Z",
+  "h1-gogo-vdp": "2026-12-24T14:50:11Z",
+  "h1-omise": "2026-12-24T14:50:11Z",
+  "bc-marketplace-expert-sl-583": "2026-12-24T14:50:11Z",
+  "bc-skin-club-managed-public-bug-bounty-engagement": "2026-12-24T14:50:11Z",
+  "int-vdp-837": "2026-12-24T14:50:11Z"
  },
  "spotlight_history": [
   {
@@ -2851,6 +2859,6 @@
   }
  ],
  "last_weekly": "2026-12-20T13:17:42Z",
- "last_post": "2026-12-23T23:44:10Z",
- "last_run": "2026-12-23T23:44:10Z"
+ "last_post": "2026-12-24T14:50:11Z",
+ "last_run": "2026-12-24T14:50:11Z"
 }

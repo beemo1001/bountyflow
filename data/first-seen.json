@@ -32,6 +32,7 @@
   "bc-opensea-managed-bug-bounty-program-622": "2026-12-18",
   "bc-presago-marketplace-bug-bounty-program": "2026-09-24",
   "bc-revyz-marketplace-bug-bounty-program-": "2026-09-24",
+  "bc-skin-club": "2026-12-24",
   "bc-skin-club-managed-public-bug-bounty-engagement": "2026-12-22",
   "bc-smart-guess-ehf-marketplace-bug-bounty-program-": "2026-10-15",
   "bc-thales-cyber-security-products-bug-bounty": "2026-10-27",
@@ -105,6 +106,7 @@
   "int-upholdcom": "2026-11-09",
   "int-uzleuven": "2026-09-30",
   "int-vdp-837": "2026-12-23",
+  "int-vdp-840": "2026-12-24",
   "int-vdp-844": "2026-12-23",
   "int-vdp-845": "2026-12-22",
   "int-vdp-846": "2026-12-22",
@@ -389,6 +391,7 @@
   "bc-shinetech-software-inc-marketplace-managed-bug-bounty-engagement-",
   "bc-shipwire",
   "bc-simplisafe-managed-bug-bounty-engagement",
+  "bc-skin-club",
   "bc-skin-club-managed-public-bug-bounty-engagement",
   "bc-skroutz-public-managed-bug-bounty",
   "bc-sky-dach-vulnerability-disclosure-program",
@@ -1064,6 +1067,7 @@
   "int-uzleuven",
   "int-vdp",
   "int-vdp-837",
+  "int-vdp-840",
   "int-vdp-844",
   "int-vdp-845",
   "int-vdp-846",
@@ -1160,5 +1164,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-12-23T23:44:10Z"
+ "updated": "2026-12-24T14:50:11Z"
 }
