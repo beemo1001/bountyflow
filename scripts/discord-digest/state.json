@@ -2173,9 +2173,6 @@
   "int-algemeendagblad": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-allegrobugbounty": {
-   "first": "2026-12-24T14:50:11Z"
-  },
   "int-arboniavdpprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2479,9 +2476,6 @@
   "int-toastvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-tomorrowland": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "int-torfs": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2500,8 +2494,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-833": {
-   "first": "2026-12-25T14:46:27Z"
+  "int-vdp-831": {
+   "first": "2026-12-25T23:26:20Z"
   },
   "int-vrtnv": {
    "first": "2026-11-08T20:29:03Z"
@@ -2685,7 +2679,6 @@
   }
  },
  "gone": {
-  "h1-publitas": "2026-11-25T17:57:54Z",
   "int-vdp-874": "2026-11-26T02:12:11Z",
   "h1-mondelez": "2026-11-26T17:42:43Z",
   "ywh-alasco-gmbh-bug-bounty-program": "2026-11-27T17:27:30Z",
@@ -2792,7 +2785,10 @@
   "int-skodaautoprivatebugbountyprogram": "2026-12-24T23:27:33Z",
   "int-vdp-840": "2026-12-24T23:27:33Z",
   "int-dstnybugbounty": "2026-12-25T14:46:27Z",
-  "int-vdp-834": "2026-12-25T14:46:27Z"
+  "int-vdp-834": "2026-12-25T14:46:27Z",
+  "int-allegrobugbounty": "2026-12-25T23:26:20Z",
+  "int-tomorrowland": "2026-12-25T23:26:20Z",
+  "int-vdp-833": "2026-12-25T23:26:20Z"
  },
  "spotlight_history": [
   {
@@ -2845,6 +2841,6 @@
   }
  ],
  "last_weekly": "2026-12-20T13:17:42Z",
- "last_post": "2026-12-25T14:46:27Z",
- "last_run": "2026-12-25T14:46:27Z"
+ "last_post": "2026-12-25T23:26:20Z",
+ "last_run": "2026-12-25T23:26:20Z"
 }
