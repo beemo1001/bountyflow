@@ -1129,9 +1129,6 @@
   "h1-wordpress": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-gocd": {
-   "first": "2026-12-20T22:22:10Z"
-  },
   "h1-nextcloud": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2395,9 +2392,6 @@
   "int-orbiavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-personio": {
-   "first": "2026-12-26T14:09:53Z"
-  },
   "int-portofantwerp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2494,8 +2488,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-831": {
-   "first": "2026-12-25T23:26:20Z"
+  "int-vdp-829": {
+   "first": "2026-12-26T22:47:10Z"
   },
   "int-vtmgo": {
    "first": "2026-11-08T20:29:03Z"
@@ -2676,7 +2670,6 @@
   }
  },
  "gone": {
-  "h1-mondelez": "2026-11-26T17:42:43Z",
   "ywh-alasco-gmbh-bug-bounty-program": "2026-11-27T17:27:30Z",
   "int-arkanenetwork": "2026-11-30T20:14:05Z",
   "h1-anthropic-cyber-jailbreak": "2026-12-02T04:27:39Z",
@@ -2785,7 +2778,10 @@
   "int-vdp-833": "2026-12-25T23:26:20Z",
   "int-dropbox": "2026-12-26T14:09:53Z",
   "int-nexuzhealth": "2026-12-26T14:09:53Z",
-  "int-vrtnv": "2026-12-26T14:09:53Z"
+  "int-vrtnv": "2026-12-26T14:09:53Z",
+  "h1-gocd": "2026-12-26T22:47:10Z",
+  "int-personio": "2026-12-26T22:47:10Z",
+  "int-vdp-831": "2026-12-26T22:47:10Z"
  },
  "spotlight_history": [
   {
@@ -2838,6 +2834,6 @@
   }
  ],
  "last_weekly": "2026-12-20T13:17:42Z",
- "last_post": "2026-12-25T23:26:20Z",
- "last_run": "2026-12-26T14:09:53Z"
+ "last_post": "2026-12-26T22:47:10Z",
+ "last_run": "2026-12-26T22:47:10Z"
 }
