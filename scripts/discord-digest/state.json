@@ -2290,9 +2290,6 @@
   "int-hrsgroupvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-heretechnologies": {
-   "first": "2026-12-15T03:36:14Z"
-  },
   "int-hetlaatstenieuws": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2469,6 +2466,9 @@
   },
   "int-toastvdp": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-tomorrowland": {
+   "first": "2026-12-27T14:34:02Z"
   },
   "int-torfs": {
    "first": "2026-11-08T20:29:03Z"
@@ -2774,28 +2774,16 @@
   "int-vdp-840": "2026-12-24T23:27:33Z",
   "int-vdp-834": "2026-12-25T14:46:27Z",
   "int-allegrobugbounty": "2026-12-25T23:26:20Z",
-  "int-tomorrowland": "2026-12-25T23:26:20Z",
   "int-vdp-833": "2026-12-25T23:26:20Z",
   "int-dropbox": "2026-12-26T14:09:53Z",
   "int-nexuzhealth": "2026-12-26T14:09:53Z",
   "int-vrtnv": "2026-12-26T14:09:53Z",
   "h1-gocd": "2026-12-26T22:47:10Z",
   "int-personio": "2026-12-26T22:47:10Z",
-  "int-vdp-831": "2026-12-26T22:47:10Z"
+  "int-vdp-831": "2026-12-26T22:47:10Z",
+  "int-heretechnologies": "2026-12-27T14:34:02Z"
  },
  "spotlight_history": [
-  {
-   "id": "h1-mercadolibre",
-   "at": "2026-11-24T04:18:11Z"
-  },
-  {
-   "id": "h1-remitly",
-   "at": "2026-11-24T04:18:11Z"
-  },
-  {
-   "id": "h1-visa",
-   "at": "2026-11-24T04:18:11Z"
-  },
   {
    "id": "h1-corporatetools",
    "at": "2026-12-03T09:02:01Z"
@@ -2831,9 +2819,21 @@
   {
    "id": "h1-mercadolibre",
    "at": "2026-12-20T13:17:42Z"
+  },
+  {
+   "id": "h1-corporatetools",
+   "at": "2026-12-27T14:34:02Z"
+  },
+  {
+   "id": "h1-remitly",
+   "at": "2026-12-27T14:34:02Z"
+  },
+  {
+   "id": "bc-sap-invitational-bug-bounty-program",
+   "at": "2026-12-27T14:34:02Z"
   }
  ],
- "last_weekly": "2026-12-20T13:17:42Z",
- "last_post": "2026-12-26T22:47:10Z",
- "last_run": "2026-12-26T22:47:10Z"
+ "last_weekly": "2026-12-27T14:34:02Z",
+ "last_post": "2026-12-27T14:34:02Z",
+ "last_run": "2026-12-27T14:34:02Z"
 }
