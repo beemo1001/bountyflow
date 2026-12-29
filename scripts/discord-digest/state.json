@@ -2164,6 +2164,9 @@
   "int-algemeendagblad": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-altera": {
+   "first": "2026-12-29T02:23:58Z"
+  },
   "int-arboniavdpprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2227,9 +2230,6 @@
   "int-digi-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-dpgmedia": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "int-dashlanevulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2283,9 +2283,6 @@
   },
   "int-hrsgroupvdp": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-heretechnologies": {
-   "first": "2026-12-27T22:51:45Z"
   },
   "int-hetparool": {
    "first": "2026-11-08T20:29:03Z"
@@ -2349,6 +2346,9 @@
   },
   "int-mobilevikings": {
    "first": "2026-12-09T22:26:09Z"
+  },
+  "int-nvidiapublicbugbounty": {
+   "first": "2026-12-29T02:23:58Z"
   },
   "int-nvidiavdp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2478,9 +2478,6 @@
   },
   "int-vdp-825": {
    "first": "2026-12-28T17:47:07Z"
-  },
-  "int-vtmgo": {
-   "first": "2026-11-08T20:29:03Z"
   },
   "int-VismaResponsibleDisclosure": {
    "first": "2026-11-08T20:29:03Z"
@@ -2704,7 +2701,6 @@
   "h1-godaddy-vdp": "2026-12-17T00:56:24Z",
   "int-vdp-863": "2026-12-17T00:56:24Z",
   "bc-nemetschek": "2026-12-17T14:20:42Z",
-  "int-altera": "2026-12-17T14:20:42Z",
   "int-vdp-858": "2026-12-17T14:20:42Z",
   "h1-reddit": "2026-12-17T22:48:05Z",
   "int-cybersecuritycoalition": "2026-12-17T22:48:05Z",
@@ -2756,7 +2752,6 @@
   "h1-dyson": "2026-12-24T23:27:33Z",
   "h1-brave": "2026-12-24T23:27:33Z",
   "int-website": "2026-12-24T23:27:33Z",
-  "int-nvidiapublicbugbounty": "2026-12-24T23:27:33Z",
   "int-skodaautoprivatebugbountyprogram": "2026-12-24T23:27:33Z",
   "int-vdp-840": "2026-12-24T23:27:33Z",
   "int-vdp-834": "2026-12-25T14:46:27Z",
@@ -2773,7 +2768,10 @@
   "int-arm": "2026-12-28T17:47:07Z",
   "int-libelle": "2026-12-28T17:47:07Z",
   "int-monzopublicbugbountyprogram": "2026-12-28T17:47:07Z",
-  "int-vdp-829": "2026-12-28T17:47:07Z"
+  "int-vdp-829": "2026-12-28T17:47:07Z",
+  "int-dpgmedia": "2026-12-29T02:23:58Z",
+  "int-heretechnologies": "2026-12-29T02:23:58Z",
+  "int-vtmgo": "2026-12-29T02:23:58Z"
  },
  "spotlight_history": [
   {
@@ -2827,5 +2825,5 @@
  ],
  "last_weekly": "2026-12-27T14:34:02Z",
  "last_post": "2026-12-28T17:47:07Z",
- "last_run": "2026-12-28T17:47:07Z"
+ "last_run": "2026-12-29T02:23:58Z"
 }
