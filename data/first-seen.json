@@ -143,6 +143,7 @@
   "int-website": "2026-09-24",
   "int-wpenginebugbounty": "2026-09-28",
   "ywh-boursobank-bug-bounty-program": "2026-11-16",
+  "ywh-cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity": "2026-12-30",
   "ywh-govtech-vulnerability-disclosure-programme-policy": "2026-10-19",
   "ywh-komoju-public-bug-bounty-program": "2026-12-02",
   "ywh-onedoc-sa-bug-bounty-program": "2026-10-14",
@@ -1129,6 +1130,7 @@
   "ywh-bug-bounty-program-blablacar",
   "ywh-cryptobox-bug-bounty",
   "ywh-cyberghost-bug-bounty-program",
+  "ywh-cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity",
   "ywh-dana-bug-bounty-program",
   "ywh-datadome-bot-bounty",
   "ywh-datadome-bug-bounty",
@@ -1178,5 +1180,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-12-30T00:37:04Z"
+ "updated": "2026-12-30T15:08:07Z"
 }
