@@ -107,6 +107,7 @@
   "int-uzleuven": "2026-09-30",
   "int-vdp-824": "2026-12-29",
   "int-vdp-825": "2026-12-28",
+  "int-vdp-826": "2026-12-30",
   "int-vdp-829": "2026-12-26",
   "int-vdp-831": "2026-12-25",
   "int-vdp-833": "2026-12-25",
@@ -1074,6 +1075,7 @@
   "int-vdp",
   "int-vdp-824",
   "int-vdp-825",
+  "int-vdp-826",
   "int-vdp-829",
   "int-vdp-831",
   "int-vdp-833",
@@ -1176,5 +1178,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-12-29T15:46:08Z"
+ "updated": "2026-12-30T00:37:04Z"
 }

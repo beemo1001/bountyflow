@@ -2161,8 +2161,8 @@
   "int-aikido": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-allegrobugbounty": {
-   "first": "2026-12-29T15:46:08Z"
+  "int-algemeendagblad": {
+   "first": "2026-12-30T00:37:04Z"
   },
   "int-altera": {
    "first": "2026-12-29T02:23:58Z"
@@ -2248,6 +2248,9 @@
   "int-driessenvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-dropbox": {
+   "first": "2026-12-30T00:37:04Z"
+  },
   "int-dropbox-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2268,9 +2271,6 @@
   },
   "int-excoscalebugbounty": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-fing": {
-   "first": "2026-12-29T15:46:08Z"
   },
   "int-fluvius": {
    "first": "2026-11-08T20:29:03Z"
@@ -2380,11 +2380,17 @@
   "int-orbiavdp": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-personio": {
+   "first": "2026-12-30T00:37:04Z"
+  },
   "int-portofantwerp": {
    "first": "2026-11-08T20:29:03Z"
   },
   "int-vdp": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-postibugbounty": {
+   "first": "2026-12-30T00:37:04Z"
   },
   "int-proofvdp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2473,8 +2479,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-824": {
-   "first": "2026-12-29T15:46:08Z"
+  "int-vdp-826": {
+   "first": "2026-12-30T00:37:04Z"
   },
   "int-vtmgo": {
    "first": "2026-12-29T15:46:08Z"
@@ -2490,6 +2496,9 @@
   },
   "int-wpengine": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-water-link": {
+   "first": "2026-12-30T00:37:04Z"
   },
   "int-water-linkvdp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2756,7 +2765,6 @@
   "int-vdp-833": "2026-12-25T23:26:20Z",
   "int-nexuzhealth": "2026-12-26T14:09:53Z",
   "int-vrtnv": "2026-12-26T14:09:53Z",
-  "int-personio": "2026-12-26T22:47:10Z",
   "int-vdp-831": "2026-12-26T22:47:10Z",
   "h1-krisp": "2026-12-28T17:47:07Z",
   "h1-bitmex": "2026-12-28T17:47:07Z",
@@ -2766,13 +2774,13 @@
   "int-monzopublicbugbountyprogram": "2026-12-28T17:47:07Z",
   "int-vdp-829": "2026-12-28T17:47:07Z",
   "int-heretechnologies": "2026-12-29T02:23:58Z",
-  "int-algemeendagblad": "2026-12-29T15:46:08Z",
   "int-devolkskrant": "2026-12-29T15:46:08Z",
-  "int-dropbox": "2026-12-29T15:46:08Z",
   "int-nvidiapublicbugbounty": "2026-12-29T15:46:08Z",
-  "int-postibugbounty": "2026-12-29T15:46:08Z",
   "int-tomorrowland": "2026-12-29T15:46:08Z",
-  "int-vdp-825": "2026-12-29T15:46:08Z"
+  "int-vdp-825": "2026-12-29T15:46:08Z",
+  "int-allegrobugbounty": "2026-12-30T00:37:04Z",
+  "int-fing": "2026-12-30T00:37:04Z",
+  "int-vdp-824": "2026-12-30T00:37:04Z"
  },
  "spotlight_history": [
   {
@@ -2825,6 +2833,6 @@
   }
  ],
  "last_weekly": "2026-12-27T14:34:02Z",
- "last_post": "2026-12-29T15:46:08Z",
- "last_run": "2026-12-29T15:46:08Z"
+ "last_post": "2026-12-30T00:37:04Z",
+ "last_run": "2026-12-30T00:37:04Z"
 }
