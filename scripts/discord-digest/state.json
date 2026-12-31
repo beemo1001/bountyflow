@@ -1102,9 +1102,6 @@
   "h1-quora": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-brave": {
-   "first": "2026-12-31T00:27:44Z"
-  },
   "h1-portswigger": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1131,6 +1128,9 @@
   },
   "h1-nextcloud": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "h1-publitas": {
+   "first": "2026-12-31T15:16:26Z"
   },
   "h1-starbucks": {
    "first": "2026-11-08T20:29:03Z"
@@ -1345,9 +1345,6 @@
   "bc-axis-os": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "bc-backblaze": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "bc-balsamiq-for-atlassian-products": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1461,6 +1458,9 @@
   },
   "bc-cloudinary": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "bc-cloudinary-486": {
+   "first": "2026-12-31T15:16:26Z"
   },
   "bc-centers-for-medicare-medicaid-services-public-bug-bounty-program-2026": {
    "first": "2026-11-08T20:29:03Z"
@@ -2242,6 +2242,9 @@
   "int-demorgen": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "int-devolkskrant": {
+   "first": "2026-12-31T15:16:26Z"
+  },
   "int-privatebankdelen": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2286,9 +2289,6 @@
   },
   "int-hrsgroupvdp": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-heretechnologies": {
-   "first": "2026-12-30T15:08:07Z"
   },
   "int-hetlaatstenieuws": {
    "first": "2026-12-29T15:46:08Z"
@@ -2385,6 +2385,9 @@
   },
   "int-orbiavdp": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "int-personio": {
+   "first": "2026-12-31T15:16:26Z"
   },
   "int-portofantwerp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2485,8 +2488,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-828": {
-   "first": "2026-12-31T00:27:44Z"
+  "int-vdp-829": {
+   "first": "2026-12-31T15:16:26Z"
   },
   "int-vtmgo": {
    "first": "2026-12-29T15:46:08Z"
@@ -2502,9 +2505,6 @@
   },
   "int-wpengine": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-water-link": {
-   "first": "2026-12-30T00:37:04Z"
   },
   "int-water-linkvdp": {
    "first": "2026-11-08T20:29:03Z"
@@ -2536,17 +2536,11 @@
   "ywh-bookbeat": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "ywh-boursobank-bug-bounty-program": {
-   "first": "2026-11-16T16:59:37Z"
-  },
   "ywh-bug-bounty-program-blablacar": {
    "first": "2026-11-08T20:29:03Z"
   },
   "ywh-cyberghost-bug-bounty-program": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "ywh-cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity": {
-   "first": "2026-12-30T15:08:07Z"
   },
   "ywh-dana-bug-bounty-program": {
    "first": "2026-11-08T20:29:03Z"
@@ -2774,18 +2768,22 @@
   "h1-fetlife": "2026-12-28T17:47:07Z",
   "int-arm": "2026-12-28T17:47:07Z",
   "int-libelle": "2026-12-28T17:47:07Z",
-  "int-vdp-829": "2026-12-28T17:47:07Z",
-  "int-devolkskrant": "2026-12-29T15:46:08Z",
   "int-nvidiapublicbugbounty": "2026-12-29T15:46:08Z",
   "int-vdp-825": "2026-12-29T15:46:08Z",
   "int-allegrobugbounty": "2026-12-30T00:37:04Z",
   "int-fing": "2026-12-30T00:37:04Z",
   "int-vdp-824": "2026-12-30T00:37:04Z",
   "int-lansweeper1": "2026-12-30T15:08:07Z",
-  "int-personio": "2026-12-30T15:08:07Z",
   "h1-hubspot": "2026-12-31T00:27:44Z",
   "int-vdp-826": "2026-12-31T00:27:44Z",
-  "ywh-louis-vuitton-malletier-public-bug-bounty-program": "2026-12-31T00:27:44Z"
+  "ywh-louis-vuitton-malletier-public-bug-bounty-program": "2026-12-31T00:27:44Z",
+  "h1-brave": "2026-12-31T15:16:26Z",
+  "bc-backblaze": "2026-12-31T15:16:26Z",
+  "int-heretechnologies": "2026-12-31T15:16:26Z",
+  "int-vdp-828": "2026-12-31T15:16:26Z",
+  "int-water-link": "2026-12-31T15:16:26Z",
+  "ywh-boursobank-bug-bounty-program": "2026-12-31T15:16:26Z",
+  "ywh-cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity": "2026-12-31T15:16:26Z"
  },
  "spotlight_history": [
   {
@@ -2838,6 +2836,6 @@
   }
  ],
  "last_weekly": "2026-12-27T14:34:02Z",
- "last_post": "2026-12-31T00:27:44Z",
- "last_run": "2026-12-31T00:27:44Z"
+ "last_post": "2026-12-31T15:16:26Z",
+ "last_run": "2026-12-31T15:16:26Z"
 }

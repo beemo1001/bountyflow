@@ -10,6 +10,7 @@
   "bc-bloompeak-s-bug-bounty": "2026-10-01",
   "bc-bytera-marketplace-managed-bug-bounty-engagement": "2026-11-04",
   "bc-capable-for-confluence-managed-bug-bounty-engagement": "2026-12-16",
+  "bc-cloudinary-486": "2026-12-31",
   "bc-coindesk-data-data-api--432": "2026-12-22",
   "bc-cvent-bug-bounty-": "2026-10-09",
   "bc-decadis-ag": "2026-10-09",
@@ -218,6 +219,7 @@
   "bc-classdojo",
   "bc-clickhouse",
   "bc-cloudinary",
+  "bc-cloudinary-486",
   "bc-codeai",
   "bc-codecentric-ag-marketplace-bug-bounty-program",
   "bc-codeclou-gmbh",
@@ -1182,5 +1184,5 @@
   "ywh-yes-we-hack",
   "ywh-zecible-public-bug-bounty-program"
  ],
- "updated": "2026-12-31T00:27:43Z"
+ "updated": "2026-12-31T15:16:26Z"
 }
