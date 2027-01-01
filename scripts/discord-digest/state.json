@@ -1345,6 +1345,9 @@
   "bc-axis-os": {
    "first": "2026-11-08T20:29:03Z"
   },
+  "bc-backblaze": {
+   "first": "2027-01-01T00:33:19Z"
+  },
   "bc-balsamiq-for-atlassian-products": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1458,9 +1461,6 @@
   },
   "bc-cloudinary": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "bc-cloudinary-486": {
-   "first": "2026-12-31T15:16:26Z"
   },
   "bc-centers-for-medicare-medicaid-services-public-bug-bounty-program-2026": {
    "first": "2026-11-08T20:29:03Z"
@@ -2419,9 +2419,6 @@
   "int-revolutvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-rivianbugbounty": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "int-rivianvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2467,9 +2464,6 @@
   "int-toastvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-tomorrowland": {
-   "first": "2026-12-30T15:08:07Z"
-  },
   "int-torfs": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2488,8 +2482,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-829": {
-   "first": "2026-12-31T15:16:26Z"
+  "int-vdp-827": {
+   "first": "2027-01-01T00:33:19Z"
   },
   "int-vtmgo": {
    "first": "2026-12-29T15:46:08Z"
@@ -2778,12 +2772,15 @@
   "int-vdp-826": "2026-12-31T00:27:44Z",
   "ywh-louis-vuitton-malletier-public-bug-bounty-program": "2026-12-31T00:27:44Z",
   "h1-brave": "2026-12-31T15:16:26Z",
-  "bc-backblaze": "2026-12-31T15:16:26Z",
   "int-heretechnologies": "2026-12-31T15:16:26Z",
   "int-vdp-828": "2026-12-31T15:16:26Z",
   "int-water-link": "2026-12-31T15:16:26Z",
   "ywh-boursobank-bug-bounty-program": "2026-12-31T15:16:26Z",
-  "ywh-cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity": "2026-12-31T15:16:26Z"
+  "ywh-cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity": "2026-12-31T15:16:26Z",
+  "bc-cloudinary-486": "2027-01-01T00:33:19Z",
+  "int-rivianbugbounty": "2027-01-01T00:33:19Z",
+  "int-tomorrowland": "2027-01-01T00:33:19Z",
+  "int-vdp-829": "2027-01-01T00:33:19Z"
  },
  "spotlight_history": [
   {
@@ -2836,6 +2833,6 @@
   }
  ],
  "last_weekly": "2026-12-27T14:34:02Z",
- "last_post": "2026-12-31T15:16:26Z",
- "last_run": "2026-12-31T15:16:26Z"
+ "last_post": "2027-01-01T00:33:19Z",
+ "last_run": "2027-01-01T00:33:19Z"
 }
