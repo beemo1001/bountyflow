@@ -859,9 +859,6 @@
   "h1-thomsonreuters-public": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "h1-streak-com": {
-   "first": "2026-11-08T20:29:03Z"
-  },
   "h1-palo-alto-software": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -1164,6 +1161,9 @@
   },
   "h1-versioncake": {
    "first": "2026-11-08T20:29:03Z"
+  },
+  "h1-algolia": {
+   "first": "2027-01-01T15:49:09Z"
   },
   "h1-grab": {
    "first": "2026-11-08T20:29:03Z"
@@ -2233,9 +2233,6 @@
   "int-digi-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-dpgmedia": {
-   "first": "2026-12-29T15:46:08Z"
-  },
   "int-dashlanevulnerabilitydisclosureprogram": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2303,9 +2300,6 @@
    "first": "2026-11-08T20:29:03Z"
   },
   "int-huisvesting": {
-   "first": "2026-11-08T20:29:03Z"
-  },
-  "int-humo": {
    "first": "2026-11-08T20:29:03Z"
   },
   "int-iciparisxl": {
@@ -2482,8 +2476,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-827": {
-   "first": "2027-01-01T00:33:19Z"
+  "int-vdp-825": {
+   "first": "2027-01-01T15:49:09Z"
   },
   "int-vtmgo": {
    "first": "2026-12-29T15:46:08Z"
@@ -2658,12 +2652,9 @@
   }
  },
  "gone": {
-  "h1-anthropic-cyber-jailbreak": "2026-12-02T04:27:39Z",
-  "int-yahoobugbounty": "2026-12-02T04:27:39Z",
   "int-vdp-871": "2026-12-03T09:02:01Z",
   "ywh-komoju-public-bug-bounty-program": "2026-12-03T09:02:01Z",
   "h1-insightly": "2026-12-04T09:55:41Z",
-  "h1-algolia": "2026-12-04T09:55:41Z",
   "int-anacondavdp": "2026-12-04T09:55:41Z",
   "h1-northerntechhq": "2026-12-05T01:46:59Z",
   "h1-x": "2026-12-05T01:46:59Z",
@@ -2763,7 +2754,6 @@
   "int-arm": "2026-12-28T17:47:07Z",
   "int-libelle": "2026-12-28T17:47:07Z",
   "int-nvidiapublicbugbounty": "2026-12-29T15:46:08Z",
-  "int-vdp-825": "2026-12-29T15:46:08Z",
   "int-allegrobugbounty": "2026-12-30T00:37:04Z",
   "int-fing": "2026-12-30T00:37:04Z",
   "int-vdp-824": "2026-12-30T00:37:04Z",
@@ -2780,7 +2770,11 @@
   "bc-cloudinary-486": "2027-01-01T00:33:19Z",
   "int-rivianbugbounty": "2027-01-01T00:33:19Z",
   "int-tomorrowland": "2027-01-01T00:33:19Z",
-  "int-vdp-829": "2027-01-01T00:33:19Z"
+  "int-vdp-829": "2027-01-01T00:33:19Z",
+  "h1-streak-com": "2027-01-01T15:49:09Z",
+  "int-dpgmedia": "2027-01-01T15:49:09Z",
+  "int-humo": "2027-01-01T15:49:09Z",
+  "int-vdp-827": "2027-01-01T15:49:09Z"
  },
  "spotlight_history": [
   {
@@ -2833,6 +2827,6 @@
   }
  ],
  "last_weekly": "2026-12-27T14:34:02Z",
- "last_post": "2027-01-01T00:33:19Z",
- "last_run": "2027-01-01T00:33:19Z"
+ "last_post": "2027-01-01T15:49:09Z",
+ "last_run": "2027-01-01T15:49:09Z"
 }
