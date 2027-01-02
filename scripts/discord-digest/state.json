@@ -2251,9 +2251,6 @@
   "int-driessenvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-dropbox": {
-   "first": "2026-12-30T00:37:04Z"
-  },
   "int-dropbox-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2286,9 +2283,6 @@
   },
   "int-hrsgroupvdp": {
    "first": "2026-11-08T20:29:03Z"
-  },
-  "int-hetlaatstenieuws": {
-   "first": "2026-12-29T15:46:08Z"
   },
   "int-hetparool": {
    "first": "2026-11-08T20:29:03Z"
@@ -2389,9 +2383,6 @@
   "int-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-postibugbounty": {
-   "first": "2026-12-30T00:37:04Z"
-  },
   "int-proofvdp": {
    "first": "2026-11-08T20:29:03Z"
   },
@@ -2476,8 +2467,8 @@
   "int-usz-vdp": {
    "first": "2026-11-08T20:29:03Z"
   },
-  "int-vdp-825": {
-   "first": "2027-01-01T15:49:09Z"
+  "int-vdp-822": {
+   "first": "2027-01-02T00:42:17Z"
   },
   "int-vtmgo": {
    "first": "2026-12-29T15:46:08Z"
@@ -2774,7 +2765,11 @@
   "h1-streak-com": "2027-01-01T15:49:09Z",
   "int-dpgmedia": "2027-01-01T15:49:09Z",
   "int-humo": "2027-01-01T15:49:09Z",
-  "int-vdp-827": "2027-01-01T15:49:09Z"
+  "int-vdp-827": "2027-01-01T15:49:09Z",
+  "int-dropbox": "2027-01-02T00:42:17Z",
+  "int-hetlaatstenieuws": "2027-01-02T00:42:17Z",
+  "int-postibugbounty": "2027-01-02T00:42:17Z",
+  "int-vdp-825": "2027-01-02T00:42:17Z"
  },
  "spotlight_history": [
   {
@@ -2827,6 +2822,6 @@
   }
  ],
  "last_weekly": "2026-12-27T14:34:02Z",
- "last_post": "2027-01-01T15:49:09Z",
- "last_run": "2027-01-01T15:49:09Z"
+ "last_post": "2027-01-02T00:42:17Z",
+ "last_run": "2027-01-02T00:42:17Z"
 }
